@@ -165,10 +165,22 @@ details p{color:var(--text);padding:0 0 18px;font-size:16px}
 .values svg{width:30px;height:30px;stroke:var(--bordeaux);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
 .values strong{font-weight:500;font-size:16px;line-height:1.35}
 .values span{color:var(--text);font-size:14.5px}
-.trio{display:flex;flex-direction:column;gap:12px}
-.trio>div{border-radius:20px;padding:24px;display:flex;flex-direction:column;gap:10px}
-.trio .q{font-family:var(--display);font-size:19px;color:var(--bordeaux);line-height:1.45}
-.review p.lang,.trio .q.lang{font-family:var(--body);font-size:17px;line-height:1.75;color:var(--text)}
+/* Ervaringen-groep: infokaart (liggend) + citaatkaarten */
+.erv-info{border-radius:20px;padding:28px 24px;display:flex;flex-direction:column;gap:14px}
+.erv-info-kop{display:flex;flex-direction:column;gap:12px}
+.erv-info h3{font-size:24px;line-height:1.2}
+.erv-info p{color:var(--text);font-size:16.5px;line-height:1.75}
+.erv-kop{margin:48px 0 20px}
+.erv-groep>.erv-kop:first-child{margin-top:0}
+.erv-grid{display:grid;gap:16px}
+.erv-kaart{margin:0;background:var(--white);border:1px solid var(--line);border-radius:20px;padding:30px 24px 24px;display:flex;flex-direction:column;gap:14px;box-shadow:0 1px 2px rgba(101,53,72,.04),0 12px 32px -20px rgba(101,53,72,.18)}
+.erv-kaart blockquote{margin:0}
+.erv-teken{font-family:var(--display);font-size:76px;line-height:1;height:26px;color:var(--bordeaux);opacity:.22;margin-left:-4px}
+.erv-kaart .q{font-family:var(--display);font-size:19px;color:var(--bordeaux);line-height:1.45}
+.erv-naam{margin-top:auto;padding-top:18px;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:2px}
+.erv-naam strong{font-weight:500;font-size:16px;color:var(--ink);letter-spacing:.01em}
+.erv-naam span{font-size:14px;color:var(--muted)}
+.review p.lang,.erv-kaart .q.lang{font-family:var(--body);font-size:17px;line-height:1.75;color:var(--text)}
 
 /* contact */
 .clist{background:var(--white);border-radius:20px;padding:4px 18px}
@@ -334,8 +346,13 @@ summary{font-size:19px}
 .values{grid-template-columns:repeat(4,minmax(0,1fr));gap:28px}
 .values strong{font-size:18px}
 .values span{font-size:16px}
-.trio{display:grid;grid-template-columns:repeat(var(--n,3),minmax(0,1fr));gap:24px}
-.trio>div{padding:32px}
+.erv-info{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:56px;align-items:center;padding:48px 56px}
+.erv-info h3{font-size:30px}
+.erv-info p{font-size:17px}
+.erv-kop{margin:72px 0 28px}
+.erv-grid{grid-template-columns:repeat(var(--n,2),minmax(0,1fr));gap:28px}
+.erv-kaart{padding:44px 48px 36px;gap:18px}
+.erv-teken{font-size:96px;height:34px}
 .cgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:56px;align-items:start}
 .frow{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
 .radios{display:flex;flex-wrap:wrap}
@@ -479,5 +496,8 @@ body.menu-open .consent{display:none}
 @media (max-width: 860px){
   p.klap:not(.open){display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:6;line-clamp:6;overflow:hidden}
   .leesmeer{display:inline-flex;align-items:center;align-self:center;min-height:44px;padding:0 4px;background:none;border:0;border-radius:0;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px;color:var(--bordeaux);font-family:var(--body);font-size:16px;font-weight:500;cursor:pointer}
-  .trio .leesmeer{align-self:flex-start}
+  .erv-kaart .leesmeer{align-self:flex-start;margin-top:-6px}
 }
+
+/* Ervaringen op tablet-breedte: iets compacter */
+@media (min-width: 861px) and (max-width: 1100px){.erv-info{gap:36px;padding:40px}.erv-info h3{font-size:26px}.erv-kaart{padding:36px 32px 30px}}
