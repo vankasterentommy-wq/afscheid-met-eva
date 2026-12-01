@@ -5,7 +5,6 @@
   },
   "blokken": [
     {
-      "_template": "hero",
       "eyebrow": "Uitvaartzorg in Best en omgeving",
       "titel": "Een dierbare overleden?",
       "tekst": "Of wil je je alvast voorbereiden op een aankomend overlijden? Je hoeft niet alles zelf uit te zoeken. Ik help je stap voor stap bij het regelen van een mooi en uniek afscheid.",
@@ -30,10 +29,10 @@
       "foto": "/img/eva-bos.jpg",
       "fotoAlt": "Eva, jouw uitvaartverzorger",
       "fotoPositie": "50% 22%",
-      "badge": "/img/sticker-e.png"
+      "badge": "/img/sticker-e.png",
+      "_template": "hero"
     },
     {
-      "_template": "stappenKort",
       "eyebrow": "Overlijden melden",
       "titel": "Er is een dierbare overleden. Wat nu?",
       "stappen": [
@@ -82,15 +81,15 @@
             "stijl": "secundair"
           }
         ]
-      }
+      },
+      "_template": "stappenKort"
     },
     {
-      "_template": "citaat",
       "citaat": "Een uitvaart is de laatste herinnering die je samen maakt. Daar wil ik graag met jullie iets bijzonders van maken.",
-      "naam": "Eva"
+      "naam": "Eva",
+      "_template": "citaat"
     },
     {
-      "_template": "kaarten",
       "eyebrow": "Afscheid met Eva",
       "titel": "Modern of traditioneel.\nGroots of intiem.\nAlles is mogelijk.",
       "intro": "Een frisse kijk op uitvaartzorg, met aandacht voor het leven.",
@@ -131,10 +130,10 @@
           "tekst": "Weten wat er kan, geeft rust. Ik denk graag alvast met je mee.",
           "link": "/voor-overlijden"
         }
-      ]
+      ],
+      "_template": "kaarten"
     },
     {
-      "_template": "fotoTekst",
       "achtergrond": "wit",
       "fotoRechts": false,
       "foto": "/img/eva-thee.jpg",
@@ -152,17 +151,18 @@
         "tekst": "Maak kennis met Eva",
         "url": "/over-eva"
       },
-      "variant": "gap18"
+      "variant": "gap18",
+      "_template": "fotoTekst"
     },
     {
-      "_template": "ervaringen",
       "ervaringen": [
         {
           "label": "Ervaringen van families",
-          "citaat": "Op de ochtend van overlijden belden we Eva en geen uur later stond ze voor ons klaar. Ze heeft ons begeleid tot en met de uitvaart en dat hebben we als heel prettig ervaren. Ze is professioneel, daadkrachtig, betrokken en erg precies! Wij kunnen terugkijken op een mooi afscheid. Dankjewel Eva!",
+          "citaat": "Op de ochtend van overlijden belden we Eva en nog geen uur later stond ze voor ons klaar. Ze heeft ons begeleid tot en met de uitvaart en dat hebben we als heel prettig ervaren. Ze is professioneel, daadkrachtig, betrokken en erg precies! Wij kunnen terugkijken op een mooi afscheid. Dankjewel Eva!",
           "naam": "Piet Bierkens, Best"
         }
-      ]
+      ],
+      "_template": "ervaringen"
     }
   ]
 }
