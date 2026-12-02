@@ -2,7 +2,7 @@
 import { tinaField } from '@tinacms/astro/tina-field';
 import Icon from '../ui/Icon.astro';
 import Img from '../ui/Img.astro';
-import { adresRegel, mailHref, safeUrl, telHref, waHref } from '../../lib/util';
+import { mailHref, safeUrl, telHref, waHref } from '../../lib/util';
 import type { Settings } from '../../lib/data';
 
 interface Props {
@@ -14,7 +14,8 @@ const { settings: s, cookies = false } = Astro.props;
 const c = s?.contact;
 const f = s?.footer;
 const cb = s?.callband;
-const adres = adresRegel(s);
+const adres = s?.contact?.adres?.trim();
+const plaatsRegel = [s?.contact?.postcode, s?.contact?.plaats].filter(Boolean).join(' ');
 ---
 <Img class="fdeco" src="/img/stokroos-ivoor.png" decorative widths={[180]} sizes="90px" />
 <div class="fcta">
@@ -32,14 +33,14 @@ const adres = adresRegel(s);
 <div class="wrap fmain">
   <div class="brand">
     <Img src="/img/logo2-ivoor.png" alt="Afscheid met Eva" widths={[400, 460]} sizes="(min-width: 861px) 230px, 200px" />
-    <span style="max-width:300px" data-tina-field={f ? tinaField(f, 'tekst') : undefined}>{f?.tekst}</span>
+    <span style="max-width:300px;white-space:pre-line" data-tina-field={f ? tinaField(f, 'tekst') : undefined}>{f?.tekst}</span>
   </div>
   <div>
     <strong>{f?.kopContact}</strong>
     <a href={telHref(s)}>{c?.telefoon}</a>
     <a href={waHref(s)}>{s?.knoppen?.whatsappKort}</a>
     <a href={mailHref(s)}>{c?.email}</a>
-    {adres && <span>{adres}</span>}
+    {adres && <span>{adres}{plaatsRegel && <><br />{plaatsRegel}</>}</span>}
     <span>{c?.bereikbaar}</span>
   </div>
   <div>
