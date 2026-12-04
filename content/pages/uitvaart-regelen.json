@@ -5,21 +5,20 @@
   },
   "blokken": [
     {
-      "_template": "paginakop",
       "eyebrow": "Uitvaart regelen",
       "titel": "Een afscheid dat bij jullie past",
-      "intro": "Modern of traditioneel. Groots of intiem. Alles is mogelijk. Ik kom bij jullie thuis langs en samen bespreken we wat voor jullie écht belangrijk is. Zonder vast draaiboek, met alle ruimte voor eigen wensen en originele ideeën.\n\nMisschien weten jullie al precies hoe het afscheid eruit moet zien, misschien hebben jullie nog geen idee. Ik denk mee en laat zien wat er allemaal mogelijk is. Jullie hoeven niet overal zelf aan te denken, daarvoor ben ik er."
+      "intro": "Modern of traditioneel. Groots of intiem. Alles is mogelijk. Ik kom bij jullie thuis langs en samen bespreken we wat voor jullie écht belangrijk is. Zonder vast draaiboek, met alle ruimte voor eigen wensen en originele ideeën.\n\nMisschien weten jullie al precies hoe het afscheid eruit moet zien, misschien hebben jullie nog geen idee. Ik denk mee en laat zien wat er allemaal mogelijk is. Jullie hoeven niet overal zelf aan te denken, daarvoor ben ik er.",
+      "_template": "paginakop"
     },
     {
-      "_template": "kaarten",
       "intro": "Wat we samen gaan regelen is in drie onderwerpen te verdelen:",
       "kaarten": [
         {
           "foto": "/img/roos-dicht.jpg",
           "fotoAlt": "Bordeaux stokroos van dichtbij",
           "fotoPositie": "50% 40%",
-          "subtitel": "Deel 1",
           "titel": "De dagen tussen overlijden en uitvaart",
+          "subtitel": "Deel 1",
           "lijst": [
             "De laatste verzorging, eventueel samen met familie",
             "Opbaren: thuis of in een uitvaartcentrum",
@@ -30,11 +29,11 @@
           ]
         },
         {
-          "foto": "/img/hero-warm.jpg",
+          "foto": "/img/65382633-07ae-40ee-8b3e-e64702148473.JPG",
           "fotoAlt": "Bospad in de ochtendmist",
           "fotoPositie": "72% 50%",
-          "subtitel": "Deel 2",
           "titel": "De uitvaart zelf",
+          "subtitel": "Deel 2",
           "lijst": [
             "Cremeren of (natuur)begraven",
             "De datum en locatie",
@@ -50,8 +49,8 @@
           "foto": "/img/roos-muur.jpg",
           "fotoAlt": "Stokrozen langs een oude muur",
           "fotoPositie": "50% 45%",
-          "subtitel": "Deel 3",
           "titel": "Het drukwerk",
+          "subtitel": "Deel 3",
           "lijst": [
             "Een rouwkaart",
             "Een advertentie",
@@ -61,13 +60,13 @@
             "Overig persoonlijk drukwerk"
           ]
         }
-      ]
+      ],
+      "_template": "kaarten"
     },
     {
-      "_template": "fotoTekst",
       "achtergrond": "wit",
       "fotoRechts": false,
-      "foto": "/img/aula-warm.jpg",
+      "foto": "/img/PHOTO-2026-11-17-20-46-13-(7).jpg",
       "fotoAlt": "Lichte afscheidsruimte met bloemen en een kaars",
       "fotoPositie": "72% 50%",
       "eyebrow": "De plek",
@@ -79,10 +78,10 @@
         "Een restaurant of café",
         "Een vertrouwde plek, misschien zelfs in jullie eigen tuin"
       ],
-      "tekstNa": "Door mijn jarenlange ervaring in de regio ken ik veel mooie en bijzondere locaties. Ik denk graag creatief met jullie mee om een plek te vinden die past bij jullie wensen, het aantal gasten en het budget."
+      "tekstNa": "Door mijn jarenlange ervaring in de regio ken ik veel mooie en bijzondere locaties. Ik denk graag creatief met jullie mee om een plek te vinden die past bij jullie wensen, het aantal gasten en het budget.",
+      "_template": "fotoTekst"
     },
     {
-      "_template": "fotoTekst",
       "achtergrond": "blush",
       "fotoRechts": true,
       "foto": "/img/roos-meer.jpg",
@@ -90,10 +89,10 @@
       "fotoPositie": "50% 40%",
       "eyebrow": "De details",
       "titel": "Wat het écht bijzonder maakt",
-      "tekst": "Een afscheid hoeft niet volgens vaste gewoontes te verlopen. Juist de persoonlijke details maken het bijzonder. Een favoriete lekkernij, die beruchte koektrommel naast de kist, een onverwacht muzieknummer of iets wat écht bij iemand hoorde. Vaak zijn het juist de kleine dingen die het grootste verschil maken."
+      "tekst": "Een afscheid hoeft niet volgens vaste gewoontes te verlopen. Juist de persoonlijke details maken het bijzonder. Een favoriete lekkernij, die beruchte koektrommel naast de kist, een onverwacht muzieknummer of iets wat écht bij iemand hoorde. Vaak zijn het juist de kleine dingen die het grootste verschil maken.",
+      "_template": "fotoTekst"
     },
     {
-      "_template": "fotoTekst",
       "achtergrond": "ivoor",
       "fotoRechts": false,
       "foto": "/img/eva-kind.jpg",
@@ -101,11 +100,12 @@
       "fotoPositie": "50% 35%",
       "eyebrow": "(Klein)kinderen",
       "titel": "Kinderen horen er ook bij",
-      "tekst": "Naast het verdriet wat kinderen zelf hebben, voelen ze ook het verdriet van de volwassenen om zich heen. Juist daarom vind ik het zo belangrijk om (klein)kinderen vanaf het begin te betrekken. Niet alleen tijdens de uitvaart, maar zelfs al bij het maken van keuzes en de voorbereidingen.\n\nSamen kijken we wat bij het kind en de leeftijd past en waar zij zich prettig bij voelen.\n\nVan het versieren van de kist, het uitkiezen van muziek tot bellen blazen tijdens de afscheidsdienst. Door kinderen de ruimte te geven om op hun eigen manier mee te doen, voelen ze zich betrokken en krijgen ook hun emoties en herinneringen een plek."
+      "tekst": "Naast het verdriet wat kinderen zelf hebben, voelen ze ook het verdriet van de volwassenen om zich heen. Juist daarom vind ik het zo belangrijk om (klein)kinderen vanaf het begin te betrekken. Niet alleen tijdens de uitvaart, maar zelfs al bij het maken van keuzes en de voorbereidingen.\n\nSamen kijken we wat bij het kind en de leeftijd past en waar zij zich prettig bij voelen.\n\nVan het versieren van de kist, het uitkiezen van muziek tot bellen blazen tijdens de afscheidsdienst. Door kinderen de ruimte te geven om op hun eigen manier mee te doen, voelen ze zich betrokken en krijgen ook hun emoties en herinneringen een plek.",
+      "_template": "fotoTekst"
     },
     {
-      "_template": "citaat",
-      "citaat": "Niets moet, maar er mag zóveel."
+      "citaat": "Niets moet, maar er mag zóveel.",
+      "_template": "citaat"
     }
   ]
 }
