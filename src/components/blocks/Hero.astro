@@ -16,7 +16,6 @@ const pos = d.fotoPositie ? `object-position:${d.fotoPositie}` : undefined;
   <div class="hero-photo">
     <span class="back" aria-hidden="true"></span>
     <Img class="arch" src={d.foto} alt={d.fotoAlt} style={pos} eager priority widths={[448, 672, 900, 1200]} sizes="(min-width: 861px) 45vw, 224px" field={tinaField(d, 'foto')} />
-    <Img class="stem" src="/img/stokroos-taupe.png" decorative widths={[76]} sizes="38px" />
     <Img class="badge" src={d.badge} decorative eager widths={[124, 240]} sizes="(min-width: 861px) 120px, 62px" field={tinaField(d, 'badge')} />
   </div>
   <div class="hero-txt center">

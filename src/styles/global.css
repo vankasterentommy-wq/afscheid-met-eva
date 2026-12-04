@@ -61,7 +61,6 @@ body.menu-open .mbar{display:none}
 .hero-photo .back{position:absolute;top:18px;left:50%;width:236px;height:296px;margin-left:-104px;border-radius:999px 999px 18px 18px;background:var(--blush)}
 .hero-photo img.arch{position:relative;width:224px;height:296px;object-position:50% 14%;box-shadow:0 10px 30px rgba(101,53,72,.12)}
 .hero-photo .badge{position:absolute;left:50%;margin-left:-142px;bottom:4px;width:62px;height:62px;border-radius:50%;border:4px solid var(--ivoor);background:var(--bordeaux)}
-.hero-photo .stem{position:absolute;right:max(0px,calc(50% - 176px));top:34px;width:38px;opacity:.75}
 .hero-txt{display:flex;flex-direction:column;gap:16px;padding-top:12px}
 .hero h1{font-size:36px}
 .avail{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:14.5px;color:var(--muted);justify-content:center}
@@ -297,7 +296,6 @@ h3,.pcard h3{font-size:25px}
 .hero-photo .back{top:24px;left:24px;width:100%;height:620px;margin-left:0}
 .hero-photo img.arch{width:100%;height:620px;object-position:50% 22%}
 .hero-photo .badge{width:120px;height:120px;left:-40px;margin-left:0;bottom:60px;border-width:8px}
-.hero-photo .stem{display:none}
 .hero-txt{gap:24px;padding-top:0}
 .hero-txt .eb{justify-content:flex-start}
 .hero-txt.center{text-align:left;align-items:flex-start}
