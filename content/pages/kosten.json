@@ -5,13 +5,12 @@
   },
   "blokken": [
     {
-      "_template": "paginakop",
       "eyebrow": "Kosten",
       "titel": "Heldere kosten, vooraf",
-      "intro": "Geen verrassingen achteraf. Je weet vooraf waar je aan toe bent, en je bepaalt zelf waar je wel en niet voor kiest."
+      "intro": "Geen verrassingen achteraf. Je weet vooraf waar je aan toe bent, en je bepaalt zelf waar je wel en niet voor kiest.",
+      "_template": "paginakop"
     },
     {
-      "_template": "tarieven",
       "achtergrond": "ivoor",
       "eyebrow": "Tarieven",
       "titel": "Mijn regeltarief",
@@ -45,10 +44,10 @@
           "tekst": "Ik help jullie graag bij het schrijven van persoonlijke teksten en het samenstellen van een compleet draaiboek voor de afscheidsdienst, inclusief muziek en foto's.",
           "noot": "Natuurlijk kunnen jullie er ook voor kiezen om dit zelf te verzorgen of een eigen uitvaartspreker in te schakelen. Bij een kerkdienst verzorgt de pastoor doorgaans de invulling van de dienst."
         }
-      ]
+      ],
+      "_template": "tarieven"
     },
     {
-      "_template": "checklist",
       "achtergrond": "wit",
       "eyebrow": "Kosten van derden",
       "titel": "Zonder extra opslag",
@@ -80,10 +79,11 @@
         }
       ],
       "band": {
-        "tekst": "Ik bespreek de mogelijkheden en bijbehorende kosten altijd vooraf met jullie, zodat jullie weloverwogen keuzes kunnen maken.",
+        "tekst": "Ik bespreek de mogelijkheden en bijbehorende kosten altijd vooraf, zodat jullie weloverwogen keuzes kunnen maken.",
         "knopTekst": "Kostenindicatie aanvragen",
         "knopLink": "/contact"
-      }
+      },
+      "_template": "checklist"
     }
   ]
 }
