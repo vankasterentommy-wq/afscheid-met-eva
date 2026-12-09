@@ -5,13 +5,12 @@
   },
   "blokken": [
     {
-      "_template": "paginakop",
       "eyebrow": "Overlijden melden",
       "titel": "Er is een dierbare overleden",
-      "intro": "Gecondoleerd met jullie verlies. In een periode waarin er veel op jullie afkomt, help ik jullie stap voor stap op weg. Samen kijken we wat er nodig is. Ik denk met jullie mee en neem zoveel mogelijk uit handen."
+      "intro": "Gecondoleerd met jullie verlies. In een periode waarin er veel op jullie afkomt, help ik jullie stap voor stap op weg. Ik denk met jullie mee en neem zoveel mogelijk uit handen.",
+      "_template": "paginakop"
     },
     {
-      "_template": "stappen",
       "belkaart": {
         "toon": true,
         "metFoto": true,
@@ -78,10 +77,10 @@
       },
       "foto": "/img/roos-zonsondergang.jpg",
       "fotoAlt": "Stokroos bij zonsondergang",
-      "fotoPositie": "50% 40%"
+      "fotoPositie": "50% 40%",
+      "_template": "stappen"
     },
     {
-      "_template": "faq",
       "achtergrond": "wit",
       "eyebrow": "Veelgestelde vragen",
       "titel": "Wat je misschien wilt weten",
@@ -120,7 +119,8 @@
           "linkTekst": "Lees meer over vóór overlijden",
           "linkUrl": "/voor-overlijden"
         }
-      ]
+      ],
+      "_template": "faq"
     }
   ]
 }
