@@ -5,13 +5,12 @@
   },
   "blokken": [
     {
-      "_template": "paginakop",
       "eyebrow": "Contact",
       "titel": "Neem gerust contact op",
-      "intro": "Voor het melden van een overlijden bel je mij direct, dag en nacht. Voor al het andere mag je ook een bericht sturen."
+      "intro": "Voor het melden van een overlijden bel je mij direct, dag en nacht. Voor al het andere mag je ook een bericht sturen.",
+      "_template": "paginakop"
     },
     {
-      "_template": "contact",
       "belTekst": "Bellen, dag en nacht",
       "whatsappTitel": "WhatsApp",
       "whatsappTekst": "Ik reageer zo snel mogelijk",
@@ -36,7 +35,8 @@
       "labelEmail": "E-mail",
       "labelBericht": "Bericht",
       "knopTekst": "Versturen",
-      "formNoot": "Een overlijden melden? Bel liever direct: 06 51 58 73 26."
+      "formNoot": "Een overlijden melden? Bel liever direct: 06 16 06 74 50",
+      "_template": "contact"
     }
   ]
 }
