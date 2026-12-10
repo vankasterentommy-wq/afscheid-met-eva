@@ -12,10 +12,13 @@ const pakketten = (d.pakketten ?? []).filter((p): p is NonNullable<typeof p> => 
 // De middelste wordt uitgelicht (bij een oneven aantal).
 // Eén pakket (één vast tarief) wordt ook uitgelicht, als losse kaart.
 const mid = pakketten.length % 2 === 1 ? (pakketten.length - 1) / 2 : -1;
+// Zonder tariefvak: de noot als uitgelicht vak naast de intro (computer) of eronder (mobiel).
+const nootVak = pakketten.length === 0 && !!d.noot;
+const kop = pakketten.length === 1 || nootVak;
 ---
 <section class={bgClass(d.achtergrond)} data-tina-field={tinaField(d)}>
   <div class="wrap sec stack" style="gap:28px">
-    <div class:list={{ 'tarief-kop': pakketten.length === 1 }} style={pakketten.length === 1 ? undefined : 'display:contents'}>
+    <div class:list={{ 'tarief-kop': kop }} style={kop ? undefined : 'display:contents'}>
     <div class="stack" style="gap:8px;max-width:760px">
       {d.eyebrow && <span class="eb" data-tina-field={tinaField(d, 'eyebrow')}>{d.eyebrow}</span>}
       {d.titel && <h2 data-tina-field={tinaField(d, 'titel')}>{d.titel}</h2>}
@@ -32,8 +35,14 @@ const mid = pakketten.length % 2 === 1 ? (pakketten.length - 1) / 2 : -1;
         ))}
       </div>
     )}
+    {nootVak && (
+      <div class="nootvak" data-tina-field={tinaField(d, 'noot')}>
+        <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+        <p>{d.noot}</p>
+      </div>
+    )}
     </div>
-    {d.noot && <p class="muted" style="max-width:760px" data-tina-field={tinaField(d, 'noot')}>{d.noot}</p>}
+    {d.noot && !nootVak && <p class="muted" style="max-width:760px" data-tina-field={tinaField(d, 'noot')}>{d.noot}</p>}
     {d.kaarten?.length ? (
       <div class="kgrid">{d.kaarten.map((k) => k && <TekstKaart data={k as unknown as PaginaBlokkenChecklistKaarten} />)}</div>
     ) : null}

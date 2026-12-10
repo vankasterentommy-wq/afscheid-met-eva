@@ -160,7 +160,7 @@ const jsonLd = {
         'scroll',
         (e) => {
           const row = e.target as HTMLElement;
-          if (!(row instanceof HTMLElement) || !row.matches('.cards,.gallery')) return;
+          if (!(row instanceof HTMLElement) || !row.matches('.cards,.gallery,.kgrid.compact')) return;
           const dots = row.nextElementSibling;
           if (!dots || !dots.classList.contains('dots')) return;
           const first = row.firstElementChild as HTMLElement | null;

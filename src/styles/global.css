@@ -510,3 +510,16 @@ dialog.melding::backdrop{background:rgba(46,34,38,.45)}
 dialog.melding p{font-size:17px;line-height:1.55;white-space:pre-line;margin:0 0 20px;color:var(--ink)}
 .melding-knoppen{display:flex;flex-wrap:wrap;gap:10px}
 .melding-knoppen .btn{flex:1 1 auto}
+
+/* Kosten: noot als uitgelicht vak (naast de intro op de computer) */
+.nootvak{display:flex;gap:16px;align-items:flex-start;background:var(--blush);border-radius:20px;padding:22px 22px 24px}
+.nootvak .ic{flex:none;width:44px;height:44px;border-radius:50%;background:var(--ivoor);color:var(--bordeaux);display:grid;place-items:center}
+.nootvak .ic svg{width:22px;height:22px}
+.nootvak p{color:var(--ink);font-size:16px;line-height:1.6;margin:0}
+@media (min-width: 861px){.nootvak{padding:28px 30px}.nootvak p{font-size:17px}}
+/* Kosten van derden: op mobiel de kaarten naast elkaar, swipebaar (zoals de fotokaarten) */
+@media (max-width: 860px){
+  .kgrid.compact{display:flex;align-items:stretch;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;margin:0 calc(var(--pad) * -1);padding:4px var(--pad) 8px;scrollbar-width:none}
+  .kgrid.compact::-webkit-scrollbar{display:none}
+  .kgrid.compact>*{flex:0 0 84%;scroll-snap-align:center}
+}

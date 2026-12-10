@@ -19,7 +19,12 @@ const b = d.band;
         {d.intro && <p style="color:var(--text)" data-tina-field={tinaField(d, 'intro')}>{d.intro}</p>}
       </div>
     )}
-    {d.kaarten?.length ? <div class="kgrid">{d.kaarten.map((k) => k && <TekstKaart data={k} />)}</div> : null}
+    {d.kaarten?.length ? (
+      <div>
+        <div class="kgrid compact">{d.kaarten.map((k) => k && <TekstKaart data={k} />)}</div>
+        {d.kaarten.length > 1 && <div class="dots" aria-hidden="true">{d.kaarten.map(() => <i></i>)}</div>}
+      </div>
+    ) : null}
     {b?.tekst && (
       <div class="band" data-tina-field={tinaField(b)}>
         <div class="stack" style="gap:4px"><span style="color:var(--text)" data-tina-field={tinaField(b, 'tekst')}>{b.tekst}</span></div>
