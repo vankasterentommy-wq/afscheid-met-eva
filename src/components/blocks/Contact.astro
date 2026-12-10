@@ -5,12 +5,15 @@ import Img from '../ui/Img.astro';
 import { adresRegel, mailHref, mapsHref, telHref, waHref } from '../../lib/util';
 import type { PaginaBlokkenContact } from '../../../tina/__generated__/types';
 import type { Settings } from '../../lib/data';
+import { pathFor, t, type Lang } from '../../lib/i18n';
 
 interface Props {
   data: PaginaBlokkenContact;
   settings?: Settings | null;
+  lang?: Lang;
 }
-const { data: d, settings: s } = Astro.props;
+const { data: d, settings: s, lang = 'nl' } = Astro.props;
+const tx = t(lang);
 const c = s?.contact;
 const adres = adresRegel(s);
 ---
@@ -27,7 +30,7 @@ const adres = adresRegel(s);
         <div class="crow"><span class="ic"><Icon name="pin" /></span><span><b>{c?.werkgebied}</b><small data-tina-field={tinaField(d, 'gebiedTekst')}>{d.gebiedTekst}</small></span></div>
       </div>
       {adres && d.kaartKnop && (
-        <div class="kaart" data-kaart-src={`https://maps.google.com/maps?q=${encodeURIComponent(adres)}&z=15&output=embed`} data-kaart-titel={`Kaart: ${adres}`}>
+        <div class="kaart" data-kaart-src={`https://maps.google.com/maps?q=${encodeURIComponent(adres)}&z=15&output=embed`} data-kaart-titel={`${tx.kaart}: ${adres}`}>
           {/* Getekende kaart in huisstijl; Google laadt pas na een klik (geen cookies vooraf). */}
           <svg class="kaart-bg" viewBox="0 0 420 240" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
             <rect width="420" height="240" fill="#F3ECE9" />
@@ -54,9 +57,10 @@ const adres = adresRegel(s);
         field={tinaField(d, 'foto')}
       />
     </div>
-    <form class="box" name="contact" method="POST" action="/bedankt" data-netlify="true" netlify-honeypot="bot-field">
+    <form class="box" name="contact" method="POST" action={pathFor('bedankt', lang)} data-netlify="true" netlify-honeypot="bot-field">
       <input type="hidden" name="form-name" value="contact" />
-      <p class="hp" aria-hidden="true"><label>Niet invullen <input name="bot-field" tabindex="-1" autocomplete="off" /></label></p>
+      <input type="hidden" name="taal" value={lang === 'en' ? 'Engels' : 'Nederlands'} />
+      <p class="hp" aria-hidden="true"><label>{tx.nietInvullen} <input name="bot-field" tabindex="-1" autocomplete="off" /></label></p>
       <h2 style="font-size:28px" data-tina-field={tinaField(d, 'formTitel')}>{d.formTitel}</h2>
       <fieldset>
         <legend data-tina-field={tinaField(d, 'formVraag')}>{d.formVraag}</legend>

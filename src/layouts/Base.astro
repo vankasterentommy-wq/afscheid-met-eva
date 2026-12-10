@@ -14,6 +14,7 @@ import Consent from '../components/layout/Consent.astro';
 import { trackingAan } from '../lib/tracking';
 import { getSettings } from '../lib/data';
 import { islands } from '../lib/islands';
+import { altPath, langOf, t } from '../lib/i18n';
 
 interface Props {
   /** URL-pad van de pagina, bv. "/" of "/kosten". */
@@ -24,12 +25,17 @@ interface Props {
 }
 const { path, title, description, noindex = false } = Astro.props;
 
-const settingsRes = await getSettings();
+const lang = langOf(path);
+const tx = t(lang);
+const settingsRes = await getSettings(lang);
 const s = settingsRes.data.instellingen;
 
 const site = Astro.site ?? new URL('https://afscheidmeteva.nl');
 const canonical = new URL(path, site).href;
-const pageTitle = title || 'Afscheid met Eva – uitvaartzorg in Best';
+const pageTitle = title || tx.titel;
+// Dezelfde pagina in de andere taal (voor hreflang)
+const nlUrl = new URL(lang === 'nl' ? path : altPath(path), site).href;
+const enUrl = new URL(lang === 'en' ? path : altPath(path), site).href;
 const ogImage = new URL('/og-image.jpg', site).href;
 const naam = s?.bedrijf?.naam ?? 'Afscheid met Eva';
 
@@ -38,7 +44,7 @@ const jsonLd = {
   '@type': 'LocalBusiness',
   '@id': new URL('/#organisatie', site).href,
   name: naam,
-  description: 'Uitvaartverzorger in Best en omgeving. Register Uitvaartverzorger, dag en nacht bereikbaar.',
+  description: tx.omschrijving,
   url: new URL('/', site).href,
   logo: new URL('/img/logo2-bordeaux.png', site).href,
   image: new URL('/img/eva-bos.jpg', site).href,
@@ -62,7 +68,7 @@ const jsonLd = {
 };
 ---
 <!doctype html>
-<html lang="nl">
+<html lang={lang}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
@@ -70,13 +76,21 @@ const jsonLd = {
     <title>{pageTitle}</title>
     {description && <meta name="description" content={description} />}
     {noindex ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={canonical} />}
+    {!noindex && (
+      <>
+        <link rel="alternate" hreflang="nl" href={nlUrl} />
+        <link rel="alternate" hreflang="en" href={enUrl} />
+        <link rel="alternate" hreflang="x-default" href={nlUrl} />
+      </>
+    )}
     <link rel="icon" href="/img/favicon-48.png" sizes="48x48" type="image/png" />
     <link rel="apple-touch-icon" href="/img/apple-touch.png" />
     <link rel="preload" href={jost400} as="font" type="font/woff2" crossorigin />
     <link rel="preload" href={jost500} as="font" type="font/woff2" crossorigin />
     <link rel="preload" href={yeseva} as="font" type="font/woff2" crossorigin />
     <meta property="og:type" content="website" />
-    <meta property="og:locale" content="nl_NL" />
+    <meta property="og:locale" content={tx.ogLocale} />
+    <meta property="og:locale:alternate" content={lang === "nl" ? "en_GB" : "nl_NL"} />
     <meta property="og:site_name" content={naam} />
     <meta property="og:title" content={pageTitle} />
     {description && <meta property="og:description" content={description} />}
@@ -84,7 +98,7 @@ const jsonLd = {
     <meta property="og:image" content={ogImage} />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="Afscheid met Eva – uitvaartzorg in Best" />
+    <meta property="og:image:alt" content={tx.titel} />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={pageTitle} />
     {description && <meta name="twitter:description" content={description} />}
@@ -102,7 +116,7 @@ const jsonLd = {
     )}
   </head>
   <body>
-    <a class="skip" href="#inhoud">Naar de inhoud</a>
+    <a class="skip" href="#inhoud">{tx.naarInhoud}</a>
     <svg width="0" height="0" style="position:absolute" aria-hidden="true">
       <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"></path></symbol>
       <symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.4A8.4 8.4 0 1 1 21 11.5z"></path></symbol>
@@ -112,22 +126,22 @@ const jsonLd = {
       <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"></path></symbol>
     </svg>
 
-    <TinaIsland name="header" wrapper={islands.header.wrapper} params={{ path }}>
+    <TinaIsland name="header" wrapper={islands.header.wrapper} params={{ path, lang }}>
       <Header settings={s} path={path} />
     </TinaIsland>
 
     <div id="inhoud" tabindex="-1"></div>
     <slot />
 
-    <TinaIsland name="footer" wrapper={islands.footer.wrapper}>
-      <Footer settings={s} cookies={trackingAan} />
+    <TinaIsland name="footer" wrapper={islands.footer.wrapper} params={{ lang }}>
+      <Footer settings={s} cookies={trackingAan} lang={lang} />
     </TinaIsland>
 
-    <TinaIsland name="mbar" wrapper={islands.mbar.wrapper}>
+    <TinaIsland name="mbar" wrapper={islands.mbar.wrapper} params={{ lang }}>
       <Mbar settings={s} />
     </TinaIsland>
 
-    {trackingAan && <Consent settings={s} />}
+    {trackingAan && <Consent settings={s} lang={lang} />}
 
     <script>
       // Mobiel menu (event delegation, zodat het ook werkt na een verversing in Tina)
@@ -140,7 +154,8 @@ const jsonLd = {
         nav.classList.toggle('open', open);
         document.body.classList.toggle('menu-open', open);
         burger.setAttribute('aria-expanded', open ? 'true' : 'false');
-        burger.setAttribute('aria-label', open ? 'Menu sluiten' : 'Menu openen');
+        const en = document.documentElement.lang === 'en';
+        burger.setAttribute('aria-label', open ? (en ? 'Close menu' : 'Menu sluiten') : en ? 'Open menu' : 'Menu openen');
         burger.querySelector('use')?.setAttribute('href', open ? '#i-x' : '#i-menu');
       };
       document.addEventListener('click', (e) => {

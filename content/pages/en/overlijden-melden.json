@@ -1,0 +1,122 @@
+{
+  "seo": {
+    "titel": "Reporting a death – Afscheid met Eva",
+    "omschrijving": "Someone dear to you has passed away. My condolences on your loss. I will help you step by step. Available day and night: 06 16 06 74 50."
+  },
+  "blokken": [
+    {
+      "eyebrow": "Reporting a death",
+      "titel": "Someone dear to you has passed away",
+      "intro": "My condolences on your loss. At a time when so much comes your way, I will help you step by step. I think along with you and take as much as possible off your hands.",
+      "_template": "paginakop"
+    },
+    {
+      "belkaart": {
+        "toon": true,
+        "metFoto": true,
+        "foto": "/img/eva-portret.jpg",
+        "naam": "Eva",
+        "functie": "Registered funeral director",
+        "label": "Available day and night",
+        "knoppen": [
+          {
+            "tekst": "Call now",
+            "soort": "bellen",
+            "stijl": "primair"
+          },
+          {
+            "tekst": "WhatsApp",
+            "soort": "whatsapp",
+            "stijl": "secundair"
+          }
+        ]
+      },
+      "titel": "What happens next",
+      "hint": "Tap a step for more information.",
+      "stappen": [
+        {
+          "titel": "Take a moment",
+          "tekst": "There is no immediate rush. Take your time to be with your loved one. Being together with family or friends can be a great comfort at this moment."
+        },
+        {
+          "titel": "Inform the doctor (GP)",
+          "tekst": "A doctor must officially confirm the death and makes sure the necessary papers are drawn up.\n\nDid your loved one pass away at home? Then contact your GP or, outside office hours, the out-of-hours GP service (huisartsenpost). Did the death occur in a hospital or care home? Then this is usually arranged by the hospital or care home.",
+          "noot": "The official death certificate is drawn up later by the municipality."
+        },
+        {
+          "titel": "Call me, day and night",
+          "tekst": "As soon as you call me, we discuss together what is needed at that moment and where your loved one can lie in repose. My care team then comes to the place of death to transfer your loved one, with care and attention, to a place that feels right for you. This can be any funeral home of your choice, but also your own home. If circumstances allow and the house is suitable, you can choose for your loved one to lie in repose at home."
+        },
+        {
+          "titel": "Arranging the funeral",
+          "tekst": "I visit you at home to discuss your wishes for the farewell in peace and quiet. Step by step, we look together at what matters to you: from the choice between burial and cremation and the location of the farewell, to the content of the service, flowers, the funeral card and other personal wishes.\n\nYou should have time to be together, share memories and consciously prepare for the farewell. That is why I take as much of the practical organisation off your hands as possible. I handle all the formalities, make the bookings and coordinate everything with the parties involved."
+        },
+        {
+          "titel": "Cost estimate",
+          "tekst": "As soon as possible, and in any case within 24 hours of our conversation, I give you insight into the costs of the funeral. You receive a clear and transparent cost estimate, with every item listed separately. That way you know exactly where you stand and you won’t face any surprises."
+        },
+        {
+          "titel": "One familiar face",
+          "tekst": "In the days leading up to the funeral, I remain your dedicated point of contact. I keep the overview, think ahead and make sure all the details fit together. That way you can focus on each other and on the farewell ahead."
+        },
+        {
+          "titel": "The day of the funeral",
+          "tekst": "On the day of the funeral, we meet at an agreed place. From that moment on, I guide you step by step. With calm, attention and an eye for every detail, together we create a fitting and personal farewell that you can look back on with a good feeling."
+        }
+      ],
+      "checklist": {
+        "titel": "Useful to have ready",
+        "lijst": [
+          "Your loved one’s proof of identity",
+          "Funeral insurance policy, if any",
+          "Funeral wishes or codicil, if recorded",
+          "Address list of family and friends",
+          "Clothing for your loved one"
+        ],
+        "noot": "Not everything at hand right away? Don’t worry, that can wait."
+      },
+      "foto": "/img/roos-zonsondergang.jpg",
+      "fotoAlt": "Hollyhock at sunset",
+      "fotoPositie": "50% 40%",
+      "_template": "stappen"
+    },
+    {
+      "achtergrond": "wit",
+      "eyebrow": "Frequently asked questions",
+      "titel": "What you may want to know",
+      "vragen": [
+        {
+          "vraag": "How soon must the funeral take place?",
+          "antwoord": "In the Netherlands, a funeral may not take place earlier than 36 hours after the death and must in principle take place no later than the sixth working day after the death. In special circumstances an exception can be made with permission from the mayor."
+        },
+        {
+          "vraag": "Can I engage you regardless of funeral insurance?",
+          "antwoord": "Yes, you are free to choose your own funeral director, wherever you are insured. I am happy to help you with the handling of any insurance and give you insight into the financial consequences. Even if you don’t have funeral insurance, you are welcome to come to me."
+        },
+        {
+          "vraag": "Can my loved one stay at home?",
+          "antwoord": "Yes, that is often possible. If circumstances and the house allow it, you can choose for your loved one to lie in repose at home.\n\nLying in repose at home can be on their own bed, in a chosen coffin or basket, on a viewing board or on a special viewing bed. Cooling or a light embalming (thanatopraxy) can be used for this.\n\nWith a light embalming, the body is temporarily preserved from the inside. This slows down the natural process of decay, and in many cases cooling is then no longer needed. A thanatopraxy treatment cannot be carried out at home, but takes place in a specially equipped and approved care room. Afterwards, your loved one is brought back home."
+        },
+        {
+          "vraag": "Do I have to decide on the content of the funeral straight away?",
+          "antwoord": "No, certainly not. We take the time to discuss the options together. Some choices need to be made at short notice, but there is room to discover step by step what suits you and your loved one."
+        },
+        {
+          "vraag": "Can I decide where the funeral takes place?",
+          "antwoord": "Absolutely. I work independently and have no fixed arrangements with any venues. This means you are free to choose a location for the farewell.\n\nDepending on the number of guests and your budget, you can choose a traditional venue such as a church, crematorium or funeral home, but also a more personal or special location. Think of a restaurant or café, an outdoor location, a familiar place, or a farewell in your own home or garden."
+        },
+        {
+          "vraag": "Are you also available at night and at weekends?",
+          "antwoord": "Yes, I am available day and night, including weekends and public holidays. You can always call me or send me a WhatsApp message whenever you need my help."
+        },
+        {
+          "vraag": "Can I also contact you before a death?",
+          "antwoord": "I would welcome that! Before a death, too, you can come to me to discuss funeral wishes, design a funeral card or arrange practical matters in advance. By talking beforehand, important choices can be made in peace, and I can also give you insight into the costs in advance. Knowing what is possible brings peace of mind.",
+          "linkTekst": "Read more about planning ahead",
+          "linkUrl": "/en/planning-ahead"
+        }
+      ],
+      "_template": "faq"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "seo": {
+    "titel": "About Eva – Afscheid met Eva",
+    "omschrijving": "I am Eva: born and raised in Best and a funeral director since 2020. With my own approach, I show that professional and respectful funeral care goes very well with a contemporary look."
+  },
+  "blokken": [
+    {
+      "achtergrond": "ivoor",
+      "fotoRechts": true,
+      "foto": "/img/eva-gezin.jpg",
+      "fotoAlt": "Eva with her husband and two children in a summer field",
+      "eyebrow": "About me",
+      "titel": "I am Eva",
+      "tekst": "Born, raised and living in Best my whole life. Only for a year-long trip around the world did I leave my familiar surroundings for a while. After coming home I got married, and together we built our life, now with two children, in the Speelheide neighbourhood.",
+      "variant": "paginakop",
+      "_template": "fotoTekst"
+    },
+    {
+      "achtergrond": "wit",
+      "fotoRechts": false,
+      "foto": "/img/eva-lach.jpg",
+      "fotoAlt": "Eva laughing in a bright room",
+      "fotoPositie": "50% 25%",
+      "eyebrow": "Funeral director since 2020",
+      "titel": "The most beautiful profession in the world",
+      "tekst": "From a young age, I had a special interest in funerals. When I experienced loss myself as a child, I became fascinated by everything that came with it. The funeral itself, the grief around it, being together with family. Despite the sadness, I found it a magical time.\n\nIn 2020 I dared to take the step towards what is, for me, the most beautiful profession in the world. I became a funeral director at the DELA cooperative. At the time I was still relatively young for the profession, but I soon noticed that this was exactly why bereaved families welcomed me so openly.\n\nRespect is not about age, or about a black, grey or navy suit, but about how you treat people. With my own approach, I show that professional and respectful funeral care goes very well with a contemporary look and fresh ideas.\n\nThe urge to no longer work within fixed frameworks, and to truly give bereaved families all the time and attention they need, became so strong that I said goodbye to DELA and started my own funeral business: Afscheid met Eva.",
+      "variant": "gap16",
+      "_template": "fotoTekst"
+    },
+    {
+      "achtergrond": "ivoor",
+      "fotoRechts": true,
+      "foto": "/img/eva-deur.jpg",
+      "fotoAlt": "Eva by a door in a bright room",
+      "fotoPositie": "50% 25%",
+      "eyebrow": "Registered funeral director",
+      "titel": "Always learning, always listening",
+      "tekst": "I completed my training during the turbulent COVID period and obtained my certificate as a Registered Funeral Director. To keep my certification, I regularly take training courses. This keeps my knowledge up to date and helps me keep developing.\n\nWhat makes my work so special to me is the trust that families place in me. Every time, I find it meaningful when a front door opens and people let me into one of the most vulnerable periods of their lives.",
+      "variant": "gap16",
+      "_template": "fotoTekst"
+    },
+    {
+      "citaat": "Bereaved families experience me as knowledgeable, caring and sincere. Someone who brings calm, listens well and thinks ahead.",
+      "toelichting": "A good funeral director not only offers sympathy and support, but stays in control and makes sure everything is arranged down to the last detail. That brings peace of mind.",
+      "_template": "citaat"
+    },
+    {
+      "infokaart": {
+        "eyebrow": "Stronger together",
+        "titel": "A familiar face, even when I am away",
+        "tekst": "Should I not be able to support you myself, you can count on my fellow funeral director Marloes Verdonschot of Para Siempre Uitvaartzorg. We share the same vision of personal and professional funeral care. That way, even when I am away, you are in trusted hands, with one familiar face."
+      },
+      "ervaringen": [
+        {
+          "label": "Experiences from families",
+          "citaat": "After the death of my father’s beloved wife, a wonderful mother and grandmother, Eva supported us with so much love, care and attention. With her professionalism, expertise and dedication, she took an enormous amount off our hands. She thought along with us on everything, sensed perfectly what we needed and even exceeded our wishes. Her warm and personal involvement meant so much to us during this sad time. We are grateful to Eva from the bottom of our hearts for everything she has done for us.",
+          "naam": "Family van Hoof, Best (translated from Dutch)"
+        },
+        {
+          "label": "Experience",
+          "citaat": "When you have to say goodbye to a very dear family member, it is incredibly sad and very difficult. It is then wonderful to have someone beside you who arranges everything for you professionally and takes the worries off your hands. Someone who stays calm, thinks of everything and above all thinks along with you. This allows you to give a beautiful, warm and entirely personal farewell in a dignified way. And Eva is that person! Like no other, Eva arranged two funerals for us. She listened to us very carefully and turned our feelings, ideas and wishes into an enormously meaningful farewell. We still look back on it with great gratitude.",
+          "naam": "Peter Das, Best (translated from Dutch)"
+        }
+      ],
+      "_template": "ervaringen"
+    }
+  ]
+}

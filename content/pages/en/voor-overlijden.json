@@ -1,0 +1,80 @@
+{
+  "seo": {
+    "titel": "Planning ahead – Afscheid met Eva",
+    "omschrijving": "Knowing what is possible brings peace of mind. Discuss your wishes, design a funeral card or arrange practical matters in advance. Free of charge and without obligation."
+  },
+  "blokken": [
+    {
+      "eyebrow": "Planning ahead",
+      "titel": "Knowing what is possible brings peace of mind",
+      "intro": "You can also come to me before a death. To discuss your wishes in advance, design a funeral card, arrange practical matters, or simply to know what is possible. I am happy to think along with you.",
+      "label": "Free of charge and without obligation",
+      "_template": "paginakop"
+    },
+    {
+      "kaarten": [
+        {
+          "foto": "/img/roos-tak.jpg",
+          "fotoAlt": "Hollyhock branch with buds",
+          "fotoPositie": "50% 35%",
+          "titel": "A wishes booklet",
+          "subtitel": "Your wishes, already on paper.",
+          "tekst": "You can request a wishes booklet from me free of charge. In it, you can record your funeral wishes in peace and quiet. Would you prefer to do this together? Then I will gladly take the time for that.",
+          "knopTekst": "Request a wishes booklet",
+          "knopLink": "/en/contact?onderwerp=Request a wishes booklet",
+          "melding": "Lovely that you would like to request a wishes booklet! The wishes booklets will be available from the end of January."
+        },
+        {
+          "foto": "/img/PHOTO-2026-11-17-20-46-13-(4).jpg",
+          "fotoAlt": "Little flowers in nature",
+          "fotoPositie": "40% 70%",
+          "titel": "Discussing your wishes",
+          "subtitel": "In peace and quiet",
+          "tekst": "What matters to you for your farewell? Together we calmly take the time to discuss wishes and ideas. What kind of farewell suits you? What would you like to record, and what would you rather leave to your loved ones? Everything can be discussed. Including the costs."
+        },
+        {
+          "foto": "/img/ChatGPT-Image-11-sep-2026,-19_16_16-(7).png",
+          "fotoAlt": "Hollyhocks up close",
+          "fotoPositie": "55% 55%",
+          "titel": "Designing a funeral card",
+          "subtitel": "That can be done in advance too",
+          "tekst": "A funeral card is often the first thing others see and read about the farewell. Together we can already think about the text, the design, the photos and the look. Without any obligation, I create a design with you at your home. This results in a card that suits you completely, without the time pressure that often comes after a death."
+        }
+      ],
+      "_template": "kaarten"
+    },
+    {
+      "achtergrond": "blush",
+      "fotoRechts": true,
+      "foto": "/img/eva-deur.jpg",
+      "fotoAlt": "Eva by a door in a bright room",
+      "fotoPositie": "50% 25%",
+      "eyebrow": "Getting to know each other, without obligation",
+      "titel": "Benefits of a conversation in advance",
+      "lijst": [
+        "Knowing what is possible brings peace of mind",
+        "No time pressure",
+        "Getting to know each other personally",
+        "Designing a funeral card in advance",
+        "Discovering the different options",
+        "Free of charge and without obligation",
+        "Relieving your loved ones",
+        "Financial clarity"
+      ],
+      "knoppen": [
+        {
+          "tekst": "Plan an introductory meeting",
+          "soort": "link",
+          "link": "/en/contact",
+          "stijl": "primair"
+        },
+        {
+          "tekst": "Send a WhatsApp",
+          "soort": "whatsapp",
+          "stijl": "secundair"
+        }
+      ],
+      "_template": "fotoTekst"
+    }
+  ]
+}

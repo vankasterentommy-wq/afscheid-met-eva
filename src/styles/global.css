@@ -523,3 +523,15 @@ dialog.melding p{font-size:17px;line-height:1.55;white-space:pre-line;margin:0 0
   .kgrid.compact::-webkit-scrollbar{display:none}
   .kgrid.compact>*{flex:0 0 84%;scroll-snap-align:center}
 }
+
+/* Taalknop (vlaggetje + EN/NL) */
+.taal{display:inline-flex;align-items:center;gap:7px;min-height:44px;padding:0 12px;border-radius:999px;border:1.5px solid var(--line);color:var(--bordeaux);font-size:14.5px;font-weight:500;letter-spacing:.06em;text-decoration:none;background:transparent}
+.taal:hover{border-color:var(--bordeaux)}
+.vlag{width:20px;height:14px;border-radius:3px;background:center/cover no-repeat;box-shadow:0 0 0 1px rgba(46,34,38,.12);flex:none}
+.vlag-en{background-image:url(/img/vlag-en.svg)}
+.vlag-nl{background-image:url(/img/vlag-nl.svg)}
+nav.main>.taal-d{display:none}
+@media (min-width: 1101px){nav.main>.taal-d{display:inline-flex;margin-left:12px}}
+/* Krap desktopmenu: alleen het vlaggetje */
+@media (min-width: 1101px) and (max-width: 1240px){nav.main>.taal-d{font-size:0;gap:0;padding:0 11px;margin-left:6px}}
+@media (max-width: 380px){.barr .taal{padding:0 9px;gap:5px}}

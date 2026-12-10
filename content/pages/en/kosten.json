@@ -1,0 +1,84 @@
+{
+  "seo": {
+    "titel": "Costs – Afscheid met Eva",
+    "omschrijving": "Clear costs, in advance. No surprises afterwards: a fixed arrangement fee and third-party costs without any mark-up."
+  },
+  "blokken": [
+    {
+      "eyebrow": "Costs",
+      "titel": "Clear costs, in advance",
+      "intro": "No surprises afterwards. You know in advance where you stand, and you decide for yourself what you do and don’t choose.",
+      "_template": "paginakop"
+    },
+    {
+      "achtergrond": "ivoor",
+      "eyebrow": "Fees",
+      "titel": "My arrangement fee",
+      "intro": "This fixed fee covers my personal guidance, the organisation of the funeral and its execution on the day itself. Third-party costs come on top of this.",
+      "noot": "Every funeral is tailor-made. To give you a good picture of the costs, we first discuss your wishes. As soon as possible, and no later than 24 hours after our conversation, you receive a clear and itemised cost estimate. That way you know exactly where you stand.",
+      "kaarten": [
+        {
+          "label": "My arrangement fee includes",
+          "titel": "",
+          "tekst": "",
+          "lijst": [
+            "Discussing the funeral wishes",
+            "Arranging the legal formalities",
+            "Booking venues, supplies and transport",
+            "Designing the printed matter",
+            "Guidance on the day of the funeral",
+            "One dedicated point of contact",
+            "Contact with the insurance company and handling the claim",
+            "Travel costs within a 50-kilometre radius"
+          ]
+        },
+        {
+          "label": "Additional guidance",
+          "titel": "Writing and putting together the farewell service",
+          "prijs": "",
+          "tekst": "I am happy to help you write personal texts and put together a complete running order for the farewell service, including music and photos.",
+          "noot": "Of course, you can also choose to take care of this yourselves or engage your own funeral speaker. For a church service, the priest usually takes care of the content of the service."
+        }
+      ],
+      "_template": "tarieven"
+    },
+    {
+      "achtergrond": "wit",
+      "eyebrow": "Third-party costs, transparent",
+      "titel": "Without any mark-up",
+      "intro": "Every life is different, and so is every farewell. Some costs come with almost every funeral, others depend on personal wishes. I pass on third-party costs at cost, without any mark-up.",
+      "kaarten": [
+        {
+          "titel": "Common costs",
+          "lijst": [
+            "Last care",
+            "Lying in repose at home or in a funeral home",
+            "Transport",
+            "Coffin, basket or other suitable alternative",
+            "Cremation or burial costs",
+            "Registering the death and required documents"
+          ]
+        },
+        {
+          "titel": "Costs depending on your wishes",
+          "lijst": [
+            "Visit(s) to pay respects",
+            "Funeral cards (digital or printed)",
+            "Newspaper notice",
+            "Hire of a venue for the farewell service",
+            "Catering",
+            "Flowers",
+            "Recording and/or livestream",
+            "Photographer"
+          ]
+        }
+      ],
+      "band": {
+        "tekst": "I always discuss the options and the associated costs openly, so that you can make well-considered choices.",
+        "knopTekst": "Request a cost estimate",
+        "knopLink": "/en/contact"
+      },
+      "_template": "checklist"
+    }
+  ]
+}

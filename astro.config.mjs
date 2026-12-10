@@ -24,7 +24,7 @@ export default defineConfig({
   integrations: [
     tina(),
     sitemap({
-      filter: (page) => !/\/(bedankt|404)$/.test(page.replace(/\/$/, '')),
+      filter: (page) => !/\/(bedankt|404|thank-you)$/.test(page.replace(/\/$/, '')),
     }),
   ],
   vite: {

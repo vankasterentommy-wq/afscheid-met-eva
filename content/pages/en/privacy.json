@@ -1,0 +1,18 @@
+{
+  "seo": {
+    "titel": "Privacy statement – Afscheid met Eva",
+    "omschrijving": "How Afscheid met Eva – Uitvaartzorg handles your personal data carefully and confidentially."
+  },
+  "blokken": [
+    {
+      "eyebrow": "Privacy",
+      "titel": "Privacy statement",
+      "_template": "paginakop"
+    },
+    {
+      "achtergrond": "ivoor",
+      "tekst": "Afscheid met Eva – Uitvaartzorg, based in Best, is responsible for the processing of personal data. I handle your data carefully and confidentially, in accordance with the General Data Protection Regulation (GDPR).\n\n## Personal data\n\nAmong other things, I process name, address, contact details, insurance details, funeral wishes and images provided. I receive this data from you, from bereaved relatives, insurers or other parties involved.\n\n## Purpose and legal basis\n\nI use personal data to respond to contact requests, record funeral wishes, arrange funerals, provide aftercare and for administration. This is done on the basis of an agreement, a legal obligation, consent or a legitimate interest, such as answering questions and handling complaints. Without the necessary data, I may not be able to provide my services. I only process special categories of personal data of living persons if a legal exception applies, for example explicit consent.\n\n## Sharing data\n\nI only share personal data when necessary, for example with funeral venues, suppliers, municipalities, insurers, fellow funeral directors and administrative or digital service providers. I do not sell personal data.\n\n## Retention and security\n\nI secure personal data carefully and do not keep it longer than necessary for the provision of services, aftercare, legal claims and legal obligations. A retention period of seven years applies to the basic tax records.\n\n## Website and contact form\n\nMy website is hosted by Netlify. If you fill in the contact form, your name, your contact details and your message are forwarded to me via Netlify and are also stored there. In doing so, Netlify processes technical data, such as your IP address, to keep the website working securely and to prevent misuse. Netlify only uses this data on my behalf. Netlify is based in the United States. As a result, data may be processed outside the European Union. This only happens with the safeguards that the GDPR requires for this.\n\n## Cookies\n\nMy website only places cookies from Google if you give your consent. On your first visit, I ask for this via a notice on the screen. If you choose ‘Accept’, Google Analytics places cookies that show me how my website is used. In addition, Google Ads places cookies that allow me to measure whether people find me through an advertisement, for example whether they then call, send a WhatsApp message or submit the contact form. Google may then also show you advertisements related to this. Google may process this data outside the European Union.\n\nIf you choose ‘No thanks’, no cookies from Google are placed. Your choice is remembered in your browser for twelve months. You can always change your choice via ‘Cookie settings’ at the bottom of every page.\n\n## Your rights\n\nWithin the legal conditions, you have the right to access, rectify, erase, transfer and restrict your personal data. You can also object and withdraw your consent. I do not use automated decision-making with significant consequences.\n\nFor questions or privacy requests, you can contact me via info@afscheidmeteva.nl. You can also file a complaint with the Dutch Data Protection Authority (Autoriteit Persoonsgegevens).\n\nAfscheid met Eva – Uitvaartzorg\nZevensprong 14, 5683 KR Best\nwww.afscheidmeteva.nl",
+      "_template": "tekst"
+    }
+  ]
+}

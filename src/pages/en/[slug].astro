@@ -1,0 +1,19 @@
+---
+/** Engelse pagina's: content/pages/en/<nl-slug>.json op een Engelse URL (zie src/lib/i18n.ts). */
+import type { GetStaticPaths } from 'astro';
+import { existsSync, readdirSync } from 'node:fs';
+import Page from '../../components/Page.astro';
+import { enSlug, pathFor } from '../../lib/i18n';
+
+export const getStaticPaths = (() => {
+  if (!existsSync('content/pages/en')) return [];
+  return readdirSync('content/pages/en')
+    .filter((f) => f.endsWith('.json'))
+    .map((f) => f.replace(/\.json$/, ''))
+    .filter((nl) => nl !== 'home' && nl !== '404')
+    .map((nl) => ({ params: { slug: enSlug(nl) }, props: { nl } }));
+}) satisfies GetStaticPaths;
+
+const { nl } = Astro.props;
+---
+<Page slug={nl} path={pathFor(nl, 'en')} noindex={nl === 'bedankt'} />

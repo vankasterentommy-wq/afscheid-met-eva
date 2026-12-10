@@ -1,0 +1,43 @@
+{
+  "seo": {
+    "titel": "Contact – Afscheid met Eva",
+    "omschrijving": "Feel free to get in touch. To report a death, call me directly, day and night: 06 16 06 74 50. For anything else, you are also welcome to send a message."
+  },
+  "blokken": [
+    {
+      "eyebrow": "Contact",
+      "titel": "Feel free to get in touch",
+      "intro": "To report a death, call me directly, day and night. For anything else, you are also welcome to send a message.",
+      "_template": "paginakop"
+    },
+    {
+      "belTekst": "Call, day and night",
+      "whatsappTitel": "WhatsApp",
+      "whatsappTekst": "I will reply as soon as possible",
+      "emailTekst": "Email",
+      "gebiedTekst": "I will visit you at home",
+      "adresTekst": "View on Google Maps",
+      "kaartKnop": "Show map",
+      "kaartNoot": "The map is loaded via Google Maps.",
+      "foto": "/img/Seren-telefoongesprek-in-warme-elegantie.png",
+      "fotoAlt": "Portrait of Eva",
+      "fotoPositie": "50% 22%",
+      "formTitel": "Send a message",
+      "formVraag": "How can I help you?",
+      "onderwerpen": [
+        "Introductory meeting",
+        "Cost estimate",
+        "Planning ahead",
+        "Request a wishes booklet",
+        "Something else"
+      ],
+      "labelNaam": "Name",
+      "labelTelefoon": "Phone",
+      "labelEmail": "Email",
+      "labelBericht": "Message",
+      "knopTekst": "Send",
+      "formNoot": "Reporting a death? Please call directly: 06 16 06 74 50",
+      "_template": "contact"
+    }
+  ]
+}

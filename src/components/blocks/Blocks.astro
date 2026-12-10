@@ -1,6 +1,7 @@
 ---
 /** Rendert alle blokken van een pagina, in de volgorde die Eva in Tina kiest. */
 import type { PageData, Settings } from '../../lib/data';
+import type { Lang } from '../../lib/i18n';
 import Hero from './Hero.astro';
 import Paginakop from './Paginakop.astro';
 import FotoTekst from './FotoTekst.astro';
@@ -18,8 +19,9 @@ import Tekst from './Tekst.astro';
 interface Props {
   page?: PageData | null;
   settings?: Settings | null;
+  lang?: Lang;
 }
-const { page, settings } = Astro.props;
+const { page, settings, lang = 'nl' } = Astro.props;
 ---
 {page?.blokken?.map((b, i) => {
   if (!b) return null;
@@ -27,15 +29,15 @@ const { page, settings } = Astro.props;
     case 'PaginaBlokkenHero': return <Hero data={b} settings={settings} />;
     case 'PaginaBlokkenPaginakop': return <Paginakop data={b} />;
     case 'PaginaBlokkenFotoTekst': return <FotoTekst data={b} settings={settings} />;
-    case 'PaginaBlokkenKaarten': return <Kaarten data={b} index={i} />;
+    case 'PaginaBlokkenKaarten': return <Kaarten data={b} index={i} lang={lang} />;
     case 'PaginaBlokkenStappenKort': return <StappenKort data={b} settings={settings} />;
     case 'PaginaBlokkenStappen': return <Stappen data={b} settings={settings} />;
     case 'PaginaBlokkenChecklist': return <Checklist data={b} />;
     case 'PaginaBlokkenTarieven': return <Tarieven data={b} />;
     case 'PaginaBlokkenFaq': return <Faq data={b} />;
     case 'PaginaBlokkenCitaat': return <Citaat data={b} />;
-    case 'PaginaBlokkenErvaringen': return <Ervaringen data={b} />;
-    case 'PaginaBlokkenContact': return <Contact data={b} settings={settings} />;
+    case 'PaginaBlokkenErvaringen': return <Ervaringen data={b} lang={lang} />;
+    case 'PaginaBlokkenContact': return <Contact data={b} settings={settings} lang={lang} />;
     case 'PaginaBlokkenTekst': return <Tekst data={b} />;
     default: return null;
   }
