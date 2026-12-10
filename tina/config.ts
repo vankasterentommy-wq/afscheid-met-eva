@@ -1,5 +1,6 @@
 import { defineConfig } from 'tinacms';
 import type { Template, TinaField } from 'tinacms';
+import { pathFor } from '../src/lib/i18n';
 
 /* ------------------------------------------------------------------
    Afscheid met Eva – TinaCMS-schema
@@ -408,8 +409,10 @@ export default defineConfig({
         ui: {
           allowedActions: { create: true, delete: true },
           router: ({ document }) => {
+            // Engelse pagina's staan in de map "en" (zelfde bestandsnaam), met een Engelse URL.
             const slug = document._sys.filename;
-            return slug === 'home' ? '/' : `/${slug}`;
+            const en = document._sys.relativePath.startsWith('en/');
+            return pathFor(slug, en ? 'en' : 'nl');
           },
         },
         fields: [
@@ -451,7 +454,8 @@ export default defineConfig({
         label: 'Instellingen',
         path: 'content/settings',
         format: 'json',
-        match: { include: 'site' },
+        // site = Nederlands, site-en = Engels (telefoon, adres en bedrijfsgegevens komen altijd uit site)
+        match: { include: '{site,site-en}' },
         ui: {
           global: true,
           allowedActions: { create: false, delete: false },

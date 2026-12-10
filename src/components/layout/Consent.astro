@@ -8,11 +8,13 @@
 import { tinaField } from '@tinacms/astro/tina-field';
 import { tracking } from '../../lib/tracking';
 import type { Settings } from '../../lib/data';
+import { pathFor, t, type Lang } from '../../lib/i18n';
 
 interface Props {
   settings?: Settings | null;
+  lang?: Lang;
 }
-const { settings: s } = Astro.props;
+const { settings: s, lang = 'nl' } = Astro.props;
 const c = s?.cookies;
 ---
 <div
@@ -20,7 +22,7 @@ const c = s?.cookies;
   id="consent"
   role="dialog"
   aria-live="polite"
-  aria-label="Cookiemelding"
+  aria-label={t(lang).cookiemelding}
   hidden
   data-ga4={tracking.ga4}
   data-ads={tracking.ads}
@@ -29,7 +31,7 @@ const c = s?.cookies;
   data-label-formulier={tracking.labels.formulier}
 >
   <p data-tina-field={c ? tinaField(c, 'tekst') : undefined}>
-    {c?.tekst} <a href="/privacy" data-tina-field={c ? tinaField(c, 'meerInfo') : undefined}>{c?.meerInfo}</a>
+    {c?.tekst} <a href={pathFor('privacy', lang)} data-tina-field={c ? tinaField(c, 'meerInfo') : undefined}>{c?.meerInfo}</a>
   </p>
   <div class="consent-knoppen">
     <button type="button" class="btn btn-p" data-consent="ja">{c?.akkoord}</button>
@@ -89,7 +91,7 @@ const c = s?.cookies;
       if (a.href.startsWith('tel:')) meld('bel_klik', labelBel);
       else if (a.hostname === 'wa.me') meld('whatsapp_klik', labelWhatsapp);
     });
-    if (location.pathname.replace(/\/$/, '') === '/bedankt') meld('formulier_verstuurd', labelFormulier);
+    if (/^\/(bedankt|en\/thank-you)$/.test(location.pathname.replace(/\.html$|\/$/g, ''))) meld('formulier_verstuurd', labelFormulier);
   };
 
   const toon = (aan: boolean) => {

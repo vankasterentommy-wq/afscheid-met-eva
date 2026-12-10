@@ -1,0 +1,122 @@
+{
+  "seo": {
+    "titel": "Reporting a death – Afscheid met Eva",
+    "omschrijving": "Someone close to you has died. I’m so sorry for your loss. I’ll guide you through it step by step. Available day and night: 06 16 06 74 50."
+  },
+  "blokken": [
+    {
+      "eyebrow": "Reporting a death",
+      "titel": "Someone close to you has died",
+      "intro": "I’m so sorry for your loss. At a time when so much is coming at you, I’ll guide you through it step by step. I’ll help you think things through and take as much off your plate as I can.",
+      "_template": "paginakop"
+    },
+    {
+      "belkaart": {
+        "toon": true,
+        "metFoto": true,
+        "foto": "/img/eva-portret.jpg",
+        "naam": "Eva",
+        "functie": "Registered funeral director",
+        "label": "Available day and night",
+        "knoppen": [
+          {
+            "tekst": "Call now",
+            "soort": "bellen",
+            "stijl": "primair"
+          },
+          {
+            "tekst": "WhatsApp",
+            "soort": "whatsapp",
+            "stijl": "secundair"
+          }
+        ]
+      },
+      "titel": "What happens next",
+      "hint": "Tap a step to read more.",
+      "stappen": [
+        {
+          "titel": "Take a moment",
+          "tekst": "There’s no need to rush. Take your time to be with your loved one. Having family or friends around you can be a real comfort right now."
+        },
+        {
+          "titel": "Contact the doctor",
+          "tekst": "A doctor needs to officially confirm the death and will arrange the necessary paperwork.\n\nIf your loved one died at home, call your GP or, outside office hours, the out-of-hours GP service (huisartsenpost). If the death happened in a hospital or care home, the staff there will usually take care of this.",
+          "noot": "The official death certificate is issued later by the municipality."
+        },
+        {
+          "titel": "Call me, day or night",
+          "tekst": "As soon as you call, we’ll talk through what is needed right then and where your loved one can rest. My care team then comes to collect your loved one, with care and respect, and takes them to a place that feels right for you. That can be any funeral home you choose, or your own home. If circumstances allow and the house is suitable, your loved one can rest at home until the funeral."
+        },
+        {
+          "titel": "Arranging the funeral",
+          "tekst": "I visit you at home to talk calmly about your wishes for the farewell. Step by step, we look at what matters most to you: from burial or cremation and the venue, to the service itself, flowers, the funeral card and any other personal wishes.\n\nYou need time to be together, to share memories and to prepare for the farewell in your own way. That’s why I take as much of the practical side off your hands as I can. I handle all the formalities, make the bookings and coordinate everything with everyone involved."
+        },
+        {
+          "titel": "Cost estimate",
+          "tekst": "As soon as possible, and always within 24 hours of our conversation, I’ll give you a clear picture of the funeral costs. You’ll receive a clear, transparent estimate with every item listed separately, so you know exactly where you stand and there are no surprises."
+        },
+        {
+          "titel": "One familiar face",
+          "tekst": "In the days before the funeral, I remain your dedicated point of contact. I keep track of everything, think ahead and make sure every detail fits together, so you can focus on each other and on the farewell ahead."
+        },
+        {
+          "titel": "The day of the funeral",
+          "tekst": "On the day of the funeral we meet at an agreed place, and from that moment I guide you through each step. Calmly, attentively and with an eye for every detail, together we create a fitting, personal farewell you can look back on with a good feeling."
+        }
+      ],
+      "checklist": {
+        "titel": "Good to have ready",
+        "lijst": [
+          "Your loved one’s ID",
+          "Funeral insurance policy, if there is one",
+          "Funeral wishes or a codicil, if written down",
+          "A list of family and friends with their addresses",
+          "Clothes for your loved one"
+        ],
+        "noot": "Don’t have everything to hand? Don’t worry, it can wait."
+      },
+      "foto": "/img/roos-zonsondergang.jpg",
+      "fotoAlt": "Hollyhock at sunset",
+      "fotoPositie": "50% 40%",
+      "_template": "stappen"
+    },
+    {
+      "achtergrond": "wit",
+      "eyebrow": "Frequently asked questions",
+      "titel": "Things you may want to know",
+      "vragen": [
+        {
+          "vraag": "How soon does the funeral have to take place?",
+          "antwoord": "In the Netherlands, a funeral cannot take place until at least 36 hours after the death, and in principle must take place no later than the sixth working day after the death. In special circumstances the mayor can grant an exception."
+        },
+        {
+          "vraag": "Can I use your services whatever funeral insurance I have?",
+          "antwoord": "Yes. You are free to choose your own funeral director, wherever you are insured. I’m happy to help with any insurance claim and to explain the financial side. And if you don’t have funeral insurance, you are just as welcome."
+        },
+        {
+          "vraag": "Can my loved one stay at home?",
+          "antwoord": "Yes, that is often possible. If circumstances and the house allow it, your loved one can rest at home.\n\nThey can lie in their own bed, in a coffin or basket of your choice, on a viewing board or on a special bed. Cooling or light embalming (thanatopraxy) can be used to make this possible.\n\nLight embalming temporarily preserves the body from within. It slows down natural changes, so in many cases cooling is no longer needed. Thanatopraxy can’t be carried out at home: it takes place in a specially equipped and approved care room, after which your loved one is brought back home."
+        },
+        {
+          "vraag": "Do I have to decide everything about the funeral straight away?",
+          "antwoord": "No, not at all. We take the time to go through the options together. Some decisions need to be made fairly quickly, but there is room to discover, step by step, what feels right for you and your loved one."
+        },
+        {
+          "vraag": "Can I choose where the funeral takes place?",
+          "antwoord": "Absolutely. I work independently and have no fixed agreements with any venues, so you are free to choose where the farewell takes place.\n\nDepending on the number of guests and your budget, you might choose a traditional venue such as a church, crematorium or funeral home, or somewhere more personal or unusual: a restaurant or café, an outdoor location, a place that meant something, or even your own home or garden."
+        },
+        {
+          "vraag": "Can I reach you at night and at weekends?",
+          "antwoord": "Yes, I’m available day and night, including weekends and public holidays. You can always call me or send a WhatsApp whenever you need me."
+        },
+        {
+          "vraag": "Can I contact you before someone has died?",
+          "antwoord": "Please do! You can come to me before a death too, to talk about funeral wishes, design a funeral card or sort out practical matters in advance. Talking things through beforehand means important decisions can be made calmly, and I can give you an idea of the costs in advance. Knowing your options brings peace of mind.",
+          "linkTekst": "Read more about planning ahead",
+          "linkUrl": "/en/planning-ahead"
+        }
+      ],
+      "_template": "faq"
+    }
+  ]
+}

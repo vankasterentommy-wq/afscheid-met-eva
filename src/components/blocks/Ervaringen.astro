@@ -1,11 +1,14 @@
 ---
 import { tinaField } from '@tinacms/astro/tina-field';
 import type { PaginaBlokkenErvaringen } from '../../../tina/__generated__/types';
+import { t, type Lang } from '../../lib/i18n';
 
 interface Props {
   data: PaginaBlokkenErvaringen;
+  lang?: Lang;
 }
-const { data: d } = Astro.props;
+const { data: d, lang: taal = 'nl' } = Astro.props;
+const leesVerder = t(taal).leesVerder;
 const items = (d.ervaringen ?? []).filter((e): e is NonNullable<typeof e> => !!e);
 const info = d.infokaart && (d.infokaart.titel || d.infokaart.tekst) ? d.infokaart : null;
 const enkel = !info && items.length === 1;
@@ -18,7 +21,7 @@ const lang = (t?: string | null) => (t ?? '').length > 200;
       <div class="review" data-tina-field={tinaField(items[0])}>
         {items[0].label && <span class="eb c" data-tina-field={tinaField(items[0], 'label')}>{items[0].label}</span>}
         <p class:list={{ lang: lang(items[0].citaat), klap: lang(items[0].citaat) }} id={`erv-${items[0].naam?.replace(/\W+/g, '-')}`} data-tina-field={tinaField(items[0], 'citaat')}>"{items[0].citaat}"</p>
-        {lang(items[0].citaat) && <button type="button" class="leesmeer" aria-expanded="false" aria-controls={`erv-${items[0].naam?.replace(/\W+/g, '-')}`}>Lees verder</button>}
+        {lang(items[0].citaat) && <button type="button" class="leesmeer" aria-expanded="false" aria-controls={`erv-${items[0].naam?.replace(/\W+/g, '-')}`}>{leesVerder}</button>}
         {items[0].naam && <span class="muted" style="font-size:15px" data-tina-field={tinaField(items[0], 'naam')}>{items[0].naam}</span>}
       </div>
     ) : (
@@ -45,7 +48,7 @@ const lang = (t?: string | null) => (t ?? '').length > 200;
                 <blockquote>
                   <p class:list={['q', { lang: lang(e.citaat), klap: lang(e.citaat) }]} id={id} data-tina-field={tinaField(e, 'citaat')}>{e.citaat}</p>
                 </blockquote>
-                {lang(e.citaat) && <button type="button" class="leesmeer" aria-expanded="false" aria-controls={id}>Lees verder</button>}
+                {lang(e.citaat) && <button type="button" class="leesmeer" aria-expanded="false" aria-controls={id}>{leesVerder}</button>}
                 {e.naam && (
                   <figcaption class="erv-naam" data-tina-field={tinaField(e, 'naam')}>
                     <strong>{wie}</strong>
@@ -70,6 +73,7 @@ const lang = (t?: string | null) => (t ?? '').length > 200;
     const open = knop.getAttribute('aria-expanded') !== 'true';
     tekst?.classList.toggle('open', open);
     knop.setAttribute('aria-expanded', String(open));
-    knop.textContent = open ? 'Minder tonen' : 'Lees verder';
+    const en = document.documentElement.lang === 'en';
+    knop.textContent = open ? (en ? 'Show less' : 'Minder tonen') : en ? 'Read more' : 'Lees verder';
   });
 </script>

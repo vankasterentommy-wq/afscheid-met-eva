@@ -1,0 +1,167 @@
+{
+  "seo": {
+    "titel": "Afscheid met Eva – funeral care in Best",
+    "omschrijving": "A fresh approach to funeral care that celebrates life. Registered funeral director in Best and the surrounding area, available day and night."
+  },
+  "blokken": [
+    {
+      "eyebrow": "Funeral care in Best and the surrounding area",
+      "titel": "Has someone close to you died?",
+      "tekst": "Or are you preparing for a loss that is on its way? You don’t have to work it all out on your own. I’ll help you think things through, take the weight off your shoulders and guide you, step by step, towards a farewell that truly fits.",
+      "knoppen": [
+        {
+          "tekst": "Call Eva – day or night",
+          "soort": "bellen",
+          "stijl": "primair"
+        },
+        {
+          "tekst": "Send a WhatsApp",
+          "soort": "whatsapp",
+          "stijl": "secundair"
+        }
+      ],
+      "usps": [
+        "Registered funeral director",
+        "Available day and night",
+        "A clear cost estimate within 24 hours"
+      ],
+      "foto": "/img/eva-bos.jpg",
+      "fotoAlt": "Eva, your funeral director",
+      "fotoPositie": "50% 22%",
+      "badge": "/img/sticker-e.png",
+      "_template": "hero"
+    },
+    {
+      "eyebrow": "Reporting a death",
+      "titel": "Someone close to you has died. What now?",
+      "stappen": [
+        {
+          "titel": "Take your time",
+          "tekst": "There’s no need to rush. Take a moment for yourself first, and let the people you want around you know what has happened."
+        },
+        {
+          "titel": "Contact the doctor",
+          "tekst": "A doctor officially confirms the death and arranges the necessary paperwork. If your loved one died at home, call your GP or the out-of-hours GP service."
+        },
+        {
+          "titel": "Call me, day or night",
+          "tekst": "We talk through what is needed right then, and I make sure your loved one is cared for with attention and can rest at home, or is taken to another place that feels right."
+        },
+        {
+          "titel": "Arranging the funeral",
+          "tekst": "I visit you at home to talk about your wishes for the farewell. In the days that follow, I’m your familiar face and we stay in close contact."
+        },
+        {
+          "titel": "Clarity on costs",
+          "tekst": "As soon as possible, and always within 24 hours of our conversation, you’ll have a clear picture of the costs."
+        },
+        {
+          "titel": "The day of the funeral",
+          "tekst": "On the day itself we come together, and I guide you step by step towards a beautiful, fitting and personal farewell."
+        }
+      ],
+      "link": {
+        "tekst": "Read all about the first steps",
+        "url": "/en/report-a-death"
+      },
+      "belkaart": {
+        "toon": true,
+        "metFoto": false,
+        "label": "Available day and night",
+        "knoppen": [
+          {
+            "tekst": "Call now",
+            "soort": "bellen",
+            "stijl": "primair"
+          },
+          {
+            "tekst": "WhatsApp",
+            "soort": "whatsapp",
+            "stijl": "secundair"
+          }
+        ]
+      },
+      "_template": "stappenKort"
+    },
+    {
+      "citaat": "A funeral is the last memory you make together. I’d love to help you make it something special.",
+      "naam": "Eva",
+      "_template": "citaat"
+    },
+    {
+      "eyebrow": "Afscheid met Eva",
+      "titel": "Modern or traditional.\nGrand or intimate.\nAnything is possible.",
+      "intro": "A fresh approach to funeral care.",
+      "kaarten": [
+        {
+          "foto": "/img/PHOTO-2026-11-17-20-46-13-(2).jpg",
+          "fotoAlt": "Green leaf",
+          "fotoPositie": "50% 50%",
+          "titel": "Reporting a death",
+          "subtitel": "The first steps",
+          "tekst": "What to do now, and what you can safely leave to me.",
+          "link": "/en/report-a-death"
+        },
+        {
+          "foto": "/img/65382633-07ae-40ee-8b3e-e64702148473.JPG",
+          "fotoAlt": "Path through the heath at sunset",
+          "fotoPositie": "72% 50%",
+          "titel": "Arranging a funeral",
+          "subtitel": "Made personal",
+          "tekst": "Burial or cremation, in a church, at home or somewhere special.",
+          "link": "/en/arranging-a-funeral"
+        },
+        {
+          "foto": "/img/roos-tak.jpg",
+          "fotoAlt": "Hollyhock",
+          "fotoPositie": "40% 70%",
+          "titel": "Costs",
+          "subtitel": "Clear from the start",
+          "tekst": "I charge one fixed arrangement fee, and pass on third-party costs exactly as they are, with no mark-up.",
+          "link": "/en/costs"
+        },
+        {
+          "foto": "/img/PHOTO-2026-11-17-20-46-13-(1).jpg",
+          "fotoAlt": "Green grass",
+          "fotoPositie": "55% 55%",
+          "titel": "Planning ahead",
+          "subtitel": "Peace of mind for later",
+          "tekst": "Knowing your options brings peace of mind. I’m happy to talk things through with you now.",
+          "link": "/en/planning-ahead"
+        }
+      ],
+      "_template": "kaarten"
+    },
+    {
+      "achtergrond": "wit",
+      "fotoRechts": false,
+      "foto": "/img/eva-thee.jpg",
+      "fotoAlt": "Eva with a cup of tea",
+      "fotoPositie": "50% 35%",
+      "eyebrow": "Your funeral director",
+      "titel": "I’m Eva",
+      "tekst": "A registered funeral director since 2020. Respect has nothing to do with age, or with a black, grey or navy suit. It’s about how you treat people. My own approach shows that professional, respectful funeral care sits perfectly well with a contemporary style and fresh ideas.",
+      "lijst": [
+        "One dedicated point of contact",
+        "A clear cost estimate within 24 hours",
+        "Independent: you’re completely free to choose the venue"
+      ],
+      "link": {
+        "tekst": "Get to know Eva",
+        "url": "/en/about-eva"
+      },
+      "variant": "gap18",
+      "_template": "fotoTekst"
+    },
+    {
+      "ervaringen": [
+        {
+          "label": "What families say",
+          "citaat": "We called Eva on the morning of the death, and within the hour she was there for us. She guided us all the way through to the funeral, which was a great comfort. She is professional, decisive, caring and wonderfully precise! We look back on a beautiful farewell. Thank you, Eva!",
+          "naam": "Piet Bierkens, Best (translated from Dutch)"
+        }
+      ],
+      "_template": "ervaringen"
+    }
+  ]
+}

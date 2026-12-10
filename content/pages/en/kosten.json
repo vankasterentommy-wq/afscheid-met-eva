@@ -1,0 +1,84 @@
+{
+  "seo": {
+    "titel": "Costs – Afscheid met Eva",
+    "omschrijving": "Clear costs, upfront. No surprises afterwards: one fixed arrangement fee, and third-party costs with no mark-up."
+  },
+  "blokken": [
+    {
+      "eyebrow": "Costs",
+      "titel": "Clear costs, upfront",
+      "intro": "No surprises afterwards. You know where you stand from the start, and you decide what you do and don’t want.",
+      "_template": "paginakop"
+    },
+    {
+      "achtergrond": "ivoor",
+      "eyebrow": "Fees",
+      "titel": "My arrangement fee",
+      "intro": "This fixed fee covers my personal support, organising the funeral and running everything on the day itself. Third-party costs are charged on top.",
+      "noot": "Every funeral is tailor-made. To give you a clear idea of the costs, we first talk about your wishes. As soon as possible, and no later than 24 hours after our conversation, you’ll receive a clear, itemised cost estimate, so you know exactly where you stand.",
+      "kaarten": [
+        {
+          "label": "My arrangement fee includes",
+          "titel": "",
+          "tekst": "",
+          "lijst": [
+            "Talking through the funeral wishes",
+            "Handling the legal formalities",
+            "Booking venues, supplies and transport",
+            "Designing the printed items",
+            "Support on the day of the funeral",
+            "One dedicated point of contact",
+            "Liaising with the insurance company and handling the claim",
+            "Travel within a 50-kilometre radius"
+          ]
+        },
+        {
+          "label": "Additional support",
+          "titel": "Writing and shaping the farewell service",
+          "prijs": "",
+          "tekst": "I’m happy to help you write personal words and put together a complete running order for the service, including music and photos.",
+          "noot": "Of course, you can also choose to do this yourselves or bring in your own celebrant. For a church service, the priest usually leads the service."
+        }
+      ],
+      "_template": "tarieven"
+    },
+    {
+      "achtergrond": "wit",
+      "eyebrow": "Third-party costs, transparent",
+      "titel": "No mark-up",
+      "intro": "Every life is different, and so is every farewell. Some costs come with almost every funeral; others depend on your personal wishes. I pass on third-party costs exactly as they are, with no mark-up.",
+      "kaarten": [
+        {
+          "titel": "Standard costs",
+          "lijst": [
+            "Washing and dressing",
+            "Resting at home or in a funeral home",
+            "Transport",
+            "Coffin, basket or other suitable alternative",
+            "Cremation or burial fees",
+            "Registering the death and required documents"
+          ]
+        },
+        {
+          "titel": "Costs that depend on your wishes",
+          "lijst": [
+            "Visit(s) to pay respects",
+            "Funeral cards (digital or printed)",
+            "Newspaper notice",
+            "Venue hire for the farewell service",
+            "Catering",
+            "Flowers",
+            "Recording and/or livestream",
+            "Photographer"
+          ]
+        }
+      ],
+      "band": {
+        "tekst": "I always talk openly about the options and what they cost, so you can make choices that feel right.",
+        "knopTekst": "Request a cost estimate",
+        "knopLink": "/en/contact"
+      },
+      "_template": "checklist"
+    }
+  ]
+}

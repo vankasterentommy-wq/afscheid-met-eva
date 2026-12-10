@@ -4,13 +4,15 @@ import Icon from '../ui/Icon.astro';
 import Img from '../ui/Img.astro';
 import { mailHref, safeUrl, telHref, waHref } from '../../lib/util';
 import type { Settings } from '../../lib/data';
+import { pathFor, type Lang } from '../../lib/i18n';
 
 interface Props {
   settings?: Settings | null;
   /** Toon de link "Cookie-instellingen" (alleen als Google-tracking is ingesteld). */
   cookies?: boolean;
+  lang?: Lang;
 }
-const { settings: s, cookies = false } = Astro.props;
+const { settings: s, cookies = false, lang = 'nl' } = Astro.props;
 const c = s?.contact;
 const f = s?.footer;
 const cb = s?.callband;
@@ -26,7 +28,7 @@ const plaatsRegel = [s?.contact?.postcode, s?.contact?.plaats].filter(Boolean).j
     </div>
     <div class="btns">
       <a href={telHref(s)} class="btn btn-l"><Icon name="phone" />{s?.knoppen?.belMet} {c?.telefoon}</a>
-      <a href="/contact" class="btn btn-o" data-tina-field={cb ? tinaField(cb, 'knopBericht') : undefined}>{cb?.knopBericht}</a>
+      <a href={pathFor('contact', lang)} class="btn btn-o" data-tina-field={cb ? tinaField(cb, 'knopBericht') : undefined}>{cb?.knopBericht}</a>
     </div>
   </div>
 </div>
@@ -54,6 +56,6 @@ const plaatsRegel = [s?.contact?.postcode, s?.contact?.plaats].filter(Boolean).j
   <div class="legal">
     <span>{f?.copyright}</span>
     <span>KvK {s?.bedrijf?.kvk} · btw {s?.bedrijf?.btw}{c?.functie && <> · {c.functie}</>}</span>
-    <span><a href="/privacy">{f?.privacy}</a>{f?.voorwaarden && <> · <a href="/voorwaarden">{f.voorwaarden}</a></>}{cookies && <> · <a href="/privacy" data-consent-open>{s?.cookies?.instellingen}</a></>}</span>
+    <span><a href={pathFor('privacy', lang)}>{f?.privacy}</a>{f?.voorwaarden && <> · <a href="/voorwaarden">{f.voorwaarden}</a></>}{cookies && <> · <a href={pathFor('privacy', lang)} data-consent-open>{s?.cookies?.instellingen}</a></>}</span>
   </div>
 </div>

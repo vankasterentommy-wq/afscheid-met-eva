@@ -1,0 +1,42 @@
+{
+  "contact": {
+    "werkgebied": "Best and the surrounding area",
+    "bereikbaar": "Available day and night",
+    "functie": "Registered funeral director"
+  },
+  "cookies": {
+    "tekst": "May this website use cookies from Google? They show me how the site is used and how people find it. You can always change your choice at the bottom of the page.",
+    "akkoord": "Accept",
+    "weigeren": "No thanks",
+    "meerInfo": "More in the privacy statement",
+    "instellingen": "Cookie settings"
+  },
+  "menu": [
+    { "tekst": "Report a death", "link": "/en/report-a-death" },
+    { "tekst": "Arranging a funeral", "link": "/en/arranging-a-funeral" },
+    { "tekst": "Costs", "link": "/en/costs" },
+    { "tekst": "Planning ahead", "link": "/en/planning-ahead" },
+    { "tekst": "About Eva", "link": "/en/about-eva" },
+    { "tekst": "Contact", "link": "/en/contact" }
+  ],
+  "knoppen": {
+    "bel247": "Call 24/7",
+    "belMet": "Call",
+    "whatsapp": "Send a WhatsApp",
+    "whatsappKort": "WhatsApp"
+  },
+  "callband": {
+    "titel": "Can I help you?",
+    "tekst": "Feel free to call or send a WhatsApp, even if you only have a question.",
+    "knopBericht": "Send a message"
+  },
+  "footer": {
+    "tekst": "A fresh approach to funeral care,\nwith attention for life.",
+    "kopContact": "Contact",
+    "kopMenu": "Quick links",
+    "kopWerkgebied": "Service area",
+    "copyright": "© 2026 Afscheid met Eva",
+    "privacy": "Privacy",
+    "voorwaarden": ""
+  }
+}

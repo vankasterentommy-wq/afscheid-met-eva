@@ -3,13 +3,15 @@ import { tinaField } from '@tinacms/astro/tina-field';
 import Img from '../ui/Img.astro';
 import { lines, safeUrl } from '../../lib/util';
 import type { PaginaBlokkenKaarten } from '../../../tina/__generated__/types';
+import { pathFor, t, type Lang } from '../../lib/i18n';
 
 interface Props {
   data: PaginaBlokkenKaarten;
   /** Plek van dit blok op de pagina; direct onder de paginakop laadt de eerste foto meteen. */
   index?: number;
+  lang?: Lang;
 }
-const { data: d, index = 99 } = Astro.props;
+const { data: d, index = 99, lang = 'nl' } = Astro.props;
 const kaarten = (d.kaarten ?? []).filter((k): k is NonNullable<typeof k> => !!k);
 const titel = lines(d.titel);
 // Zonder bloktitel zijn de kaarttitels de eerste kopjes onder de paginatitel (h2), anders h3.
@@ -44,7 +46,7 @@ const sizes = kaarten.length > 3 ? '(min-width: 861px) 25vw, 78vw' : '(min-width
         );
       }
       const metLijst = !!k.lijst?.length;
-      const knopUrl = safeUrl(k.knopLink) || '/contact';
+      const knopUrl = safeUrl(k.knopLink) || pathFor('contact', lang);
       const melding = k.melding?.trim();
       return (
         <div class="pcard l" data-tina-field={tinaField(k)}>
@@ -64,7 +66,7 @@ const sizes = kaarten.length > 3 ? '(min-width: 861px) 25vw, 78vw' : '(min-width
               <p data-tina-field={tinaField(k, 'melding')}>{melding}</p>
               <div class="melding-knoppen">
                 <a href={knopUrl} class="btn btn-p">{k.knopTekst}</a>
-                <button type="button" class="btn btn-s" data-sluit>Sluiten</button>
+                <button type="button" class="btn btn-s" data-sluit>{t(lang).sluiten}</button>
               </div>
             </dialog>
           )}
