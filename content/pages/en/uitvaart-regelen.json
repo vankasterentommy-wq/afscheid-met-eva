@@ -1,17 +1,17 @@
 {
   "seo": {
     "titel": "Arranging a funeral – Afscheid met Eva",
-    "omschrijving": "A farewell that suits you. Modern or traditional, grand or intimate: I visit you at home and together we discuss what truly matters to you."
+    "omschrijving": "A farewell that suits you. Modern or traditional, grand or intimate: I visit you at home and together we talk about what really matters to you."
   },
   "blokken": [
     {
       "eyebrow": "Arranging a funeral",
       "titel": "A farewell that suits you",
-      "intro": "Modern or traditional. Grand or intimate. Anything is possible. I visit you at home and together we discuss what truly matters to you. No fixed script, with plenty of room for your own wishes and original ideas.\n\nPerhaps you already know exactly what the farewell should look like, perhaps you have no idea yet. I think along with you and show you everything that is possible. You don’t have to think of everything yourself; that is what I am here for.",
+      "intro": "Modern or traditional. Grand or intimate. Anything is possible. I visit you at home and together we talk about what really matters to you. There’s no set script, and plenty of room for your own wishes and original ideas.\n\nPerhaps you already know exactly how you want the farewell to be, or perhaps you have no idea yet. I’ll help you think it through and show you everything that’s possible. You don’t have to think of everything yourself; that’s what I’m here for.",
       "_template": "paginakop"
     },
     {
-      "intro": "Below you can see what we will arrange together:",
+      "intro": "Here’s what we’ll arrange together:",
       "kaarten": [
         {
           "foto": "/img/roos-dicht.jpg",
@@ -20,12 +20,12 @@
           "titel": "The days between the death and the funeral",
           "subtitel": "Part 1",
           "lijst": [
-            "The last care, possibly together with family",
-            "Lying in repose: at home or in a funeral home",
-            "An opportunity for visits to pay respects",
-            "A tangible keepsake, such as a fingerprint",
+            "Washing and dressing, with family if you wish",
+            "Resting at home or in a funeral home",
+            "A chance for people to come and pay their respects",
+            "A keepsake, such as a fingerprint",
             "Choosing a coffin, basket or alternative",
-            "Floral arrangement, flower ribbon or loose flowers"
+            "A floral arrangement, flower ribbon or loose flowers"
           ]
         },
         {
@@ -36,28 +36,28 @@
           "subtitel": "Part 2",
           "lijst": [
             "Cremation or (natural) burial",
-            "The date and location",
+            "The date and venue",
             "Transport and arrival",
-            "Content with music, photos and memories",
+            "Music, photos and memories",
             "Involving children in the farewell",
             "A recording or livestream",
-            "Photographer",
-            "Getting together afterwards (drinks, a toast or a coffee reception)"
+            "A photographer",
+            "Getting together afterwards (drinks, a toast or coffee and cake)"
           ]
         },
         {
           "foto": "/img/roos-muur.jpg",
           "fotoAlt": "Hollyhocks along an old wall",
           "fotoPositie": "50% 45%",
-          "titel": "The printed matter",
+          "titel": "Printed items",
           "subtitel": "Part 3",
           "lijst": [
             "A funeral card",
             "A newspaper notice",
             "Memorial cards",
-            "A photo next to the coffin",
+            "A photo by the coffin",
             "A condolence book",
-            "Other personal printed matter"
+            "Other personal printed items"
           ]
         }
       ],
@@ -69,16 +69,16 @@
       "foto": "/img/PHOTO-2026-11-17-20-46-13-(7).jpg",
       "fotoAlt": "Bright farewell room with flowers and a candle",
       "fotoPositie": "72% 50%",
-      "eyebrow": "The place",
-      "titel": "Free to choose the location",
-      "tekst": "I work independently and am not tied to fixed venues. Whether you choose a traditional funeral venue or a special, personal place: a lot is possible.\n\nThink for example of:",
+      "eyebrow": "The venue",
+      "titel": "Free to choose where",
+      "tekst": "I work independently and am not tied to any venue. Whether you choose a traditional funeral venue or a special, personal place, a lot is possible.\n\nFor example:",
       "chips": [
         "A church, crematorium or funeral home",
-        "An atmospheric hall at an external venue",
+        "An attractive hall at an outside venue",
         "A restaurant or café",
-        "A familiar place, perhaps even your own garden"
+        "A place that means something to you, perhaps even your own garden"
       ],
-      "tekstNa": "Thanks to my years of experience in the region, I know many beautiful and special locations. I am happy to think creatively with you to find a place that suits your wishes, the number of guests and your budget.",
+      "tekstNa": "With years of experience in the area, I know many beautiful and unusual venues. I’m happy to think creatively with you to find a place that suits your wishes, the number of guests and your budget.",
       "_template": "fotoTekst"
     },
     {
@@ -89,7 +89,7 @@
       "fotoPositie": "50% 40%",
       "eyebrow": "The details",
       "titel": "What makes it truly special",
-      "tekst": "A farewell doesn’t have to follow fixed customs. It is the personal details that make it special. A favourite treat, that famous biscuit tin next to the coffin, an unexpected song or something that truly belonged to someone. Often it is the small things that make the biggest difference.",
+      "tekst": "A farewell doesn’t have to follow tradition. It’s the personal touches that make it special: a favourite treat, that famous biscuit tin next to the coffin, an unexpected song, or something that was so typically them. Often it’s the little things that make the biggest difference.",
       "_template": "fotoTekst"
     },
     {
@@ -98,13 +98,13 @@
       "foto": "/img/eva-kind.jpg",
       "fotoAlt": "Eva kneeling and holding the hands of a little boy",
       "fotoPositie": "50% 35%",
-      "eyebrow": "(Grand)children",
-      "titel": "Children belong there too",
-      "tekst": "Besides their own grief, children also feel the grief of the adults around them. That is exactly why I find it so important to involve (grand)children from the very beginning. Not only during the funeral, but even when making choices and during the preparations.\n\nTogether we look at what suits their age and what they feel comfortable with.\n\nFrom decorating the coffin and choosing music to blowing bubbles during the farewell service. By giving children room to take part in their own way, they feel involved and their emotions and memories get a place too.",
+      "eyebrow": "Children and grandchildren",
+      "titel": "Children belong too",
+      "tekst": "As well as their own grief, children also feel the grief of the adults around them. That’s exactly why I think it’s so important to involve children and grandchildren from the very start. Not just at the funeral itself, but also when choices are made and preparations begin.\n\nTogether we look at what suits their age and what they feel comfortable with.\n\nFrom decorating the coffin and choosing music to blowing bubbles during the service. When children have room to take part in their own way, they feel included, and their emotions and memories get a place too.",
       "_template": "fotoTekst"
     },
     {
-      "citaat": "Nothing is required, but so much is possible.",
+      "citaat": "Nothing is a must, but so much is possible.",
       "_template": "citaat"
     }
   ]
