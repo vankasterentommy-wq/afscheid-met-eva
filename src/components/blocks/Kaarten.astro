@@ -44,6 +44,8 @@ const sizes = kaarten.length > 3 ? '(min-width: 861px) 25vw, 78vw' : '(min-width
         );
       }
       const metLijst = !!k.lijst?.length;
+      const knopUrl = safeUrl(k.knopLink) || '/contact';
+      const melding = k.melding?.trim();
       return (
         <div class="pcard l" data-tina-field={tinaField(k)}>
           {img}
@@ -53,10 +55,37 @@ const sizes = kaarten.length > 3 ? '(min-width: 861px) 25vw, 78vw' : '(min-width
             {!metLijst && k.subtitel && <span class="sub" data-tina-field={tinaField(k, 'subtitel')}>{k.subtitel}</span>}
             {k.tekst && <p data-tina-field={tinaField(k, 'tekst')}>{k.tekst}</p>}
             {metLijst && <ul class="check">{k.lijst!.map((l, i) => <li data-tina-field={tinaField(k, 'lijst', i)}>{l}</li>)}</ul>}
+            {k.knopTekst && (
+              <a href={knopUrl} class="btn btn-p kaart-knop" data-melding={melding || undefined} data-tina-field={tinaField(k, 'knopTekst')}>{k.knopTekst}</a>
+            )}
           </div>
+          {k.knopTekst && melding && (
+            <dialog class="melding" aria-label={k.knopTekst}>
+              <p data-tina-field={tinaField(k, 'melding')}>{melding}</p>
+              <div class="melding-knoppen">
+                <a href={knopUrl} class="btn btn-p">{k.knopTekst}</a>
+                <button type="button" class="btn btn-s" data-sluit>Sluiten</button>
+              </div>
+            </dialog>
+          )}
         </div>
       );
     })}
   </div>
   <div class="dots" aria-hidden="true">{kaarten.map(() => <i></i>)}</div>
 </section>
+
+<script>
+  // Knop met melding: eerst de pop-up tonen, daarna pas verder naar de link.
+  document.addEventListener('click', (e) => {
+    const el = e.target as Element | null;
+    const knop = el?.closest<HTMLAnchorElement>('a.kaart-knop[data-melding]');
+    if (knop) {
+      const d = knop.closest('.pcard')?.querySelector<HTMLDialogElement>('dialog.melding');
+      if (d?.showModal) { e.preventDefault(); d.showModal(); }
+      return;
+    }
+    const d = el?.closest<HTMLDialogElement>('dialog.melding');
+    if (d && (el?.closest('[data-sluit]') || el === d)) d.close();
+  });
+</script>

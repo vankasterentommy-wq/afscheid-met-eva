@@ -14,6 +14,17 @@
     {
       "kaarten": [
         {
+          "foto": "/img/roos-tak.jpg",
+          "fotoAlt": "Tak van een stokroos met knoppen",
+          "fotoPositie": "50% 35%",
+          "titel": "Een wensenboekje",
+          "subtitel": "Jouw wensen, alvast op papier.",
+          "tekst": "Je kunt bij mij kosteloos een wensenboekje aanvragen. Hierin kun je in alle rust je uitvaartwensen vastleggen. Vind je het prettig om dit samen te doen? Dan neem ik daar graag de tijd voor.",
+          "knopTekst": "Wensenboekje aanvragen",
+          "knopLink": "/contact?onderwerp=Wensenboekje",
+          "melding": "Fijn dat je een wensenboekje wilt aanvragen! De wensenboekjes zijn vanaf eind januari beschikbaar."
+        },
+        {
           "foto": "/img/PHOTO-2026-11-17-20-46-13-(4).jpg",
           "fotoAlt": "Bloemetjes in de natuur",
           "fotoPositie": "40% 70%",
@@ -28,14 +39,6 @@
           "titel": "Een rouwkaart maken",
           "subtitel": "Dat kan ook al vooraf",
           "tekst": "Een rouwkaart is vaak het eerste wat anderen zien en lezen over het afscheid. Samen kunnen we alvast nadenken over de tekst, het ontwerp, de foto's en de uitstraling. Geheel vrijblijvend maak ik bij jullie thuis alvast een ontwerp. Zo ontstaat er een kaart die helemaal bij jullie past, zonder de tijdsdruk die er na een overlijden vaak is."
-        },
-        {
-          "foto": "/img/roos-tak.jpg",
-          "fotoAlt": "Tak van een stokroos met knoppen",
-          "fotoPositie": "50% 35%",
-          "titel": "Een wensenboekje",
-          "subtitel": "Jouw wensen, alvast op papier.",
-          "tekst": "Je kunt bij mij kosteloos een wensenboekje aanvragen. Hierin kun je in alle rust je uitvaartwensen vastleggen. Vind je het prettig om dit samen te doen? Dan neem ik daar graag de tijd voor."
         }
       ],
       "_template": "kaarten"
