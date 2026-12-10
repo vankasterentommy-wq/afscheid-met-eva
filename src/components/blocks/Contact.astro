@@ -79,6 +79,14 @@ const adres = adresRegel(s);
 </section>
 
 <script>
+  // Onderwerp alvast kiezen via de link, bijv. /contact?onderwerp=Wensenboekje
+  const gekozen = new URLSearchParams(location.search).get('onderwerp')?.trim().toLowerCase();
+  if (gekozen) {
+    const radios = [...document.querySelectorAll<HTMLInputElement>('form[name="contact"] input[name="onderwerp"]')];
+    const r = radios.find((x) => x.value.toLowerCase() === gekozen) ?? radios.find((x) => x.value.toLowerCase().startsWith(gekozen));
+    if (r) r.checked = true;
+  }
+
   // Google Maps pas laden na een klik (event delegation: werkt ook na verversen in Tina)
   document.addEventListener('click', (e) => {
     const knop = (e.target as Element | null)?.closest('[data-kaart-laden]');
