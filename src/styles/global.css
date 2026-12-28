@@ -538,3 +538,14 @@ nav.main>.taal-d{display:none}
 /* Krap desktopmenu: alleen het vlaggetje */
 @media (min-width: 1101px) and (max-width: 1240px){nav.main>.taal-d{font-size:0;gap:0;padding:0 11px;margin-left:6px}}
 @media (max-width: 380px){.barr .taal{padding:0 9px;gap:5px}}
+
+/* Homepage mobiel: minder belknoppen (hero + zwevende balk volstaan) */
+@media (max-width:860px){
+.home .bar .iconbtn.call{display:none}
+.home .wnu .callbox{display:none}
+.home .fcta .btn-l{display:none}
+.home .fcta .btn-o{background:var(--ivoor);color:var(--bordeaux);border-color:var(--ivoor)}
+.home .mbar{transform:translateY(110%);transition:transform .3s ease;visibility:hidden}
+.home.mbar-aan .mbar{transform:none;visibility:visible}
+}
+@media (max-width:860px) and (prefers-reduced-motion:reduce){.home .mbar{transition:none}}
