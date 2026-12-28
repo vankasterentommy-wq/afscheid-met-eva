@@ -23,7 +23,7 @@ const pos = d.fotoPositie ? `object-position:${d.fotoPositie}` : undefined;
     <h1 data-tina-field={tinaField(d, 'titel')}>{d.titel}</h1>
     {d.tekst && <p class="lead" data-tina-field={tinaField(d, 'tekst')}>{d.tekst}</p>}
     {d.knoppen?.length ? (
-      <div class="btns">{d.knoppen.map((k, i) => k && <Knop knop={k} settings={settings} field={tinaField(d, 'knoppen', i)} />)}</div>
+      <div class="btns">{d.knoppen.map((k, i) => k && <Knop knop={k} settings={settings} nummer field={tinaField(d, 'knoppen', i)} />)}</div>
     ) : null}
     {d.usps?.length ? (
       <div class="avail">{d.usps.map((u, i) => <span data-tina-field={tinaField(d, 'usps', i)}>{u}</span>)}</div>

@@ -28,6 +28,9 @@ p{margin:0}
 .btn-o{background:transparent;color:var(--ivoor);border-color:rgba(250,247,242,.7)}
 .btns{display:flex;flex-direction:column;gap:10px}
 .btns .btn{width:100%}
+.btn-nr{min-height:64px;padding-top:8px;padding-bottom:8px}
+.btn-tk{display:flex;flex-direction:column;align-items:flex-start;line-height:1.25}
+.btn-tel{font-size:19px;font-weight:600;letter-spacing:.04em;white-space:nowrap}
 .link{font-weight:500;text-decoration:none;color:var(--bordeaux);display:inline-flex;gap:8px;align-items:center;border-bottom:1px solid var(--taupe);padding-bottom:2px;align-self:flex-start}
 .link:after{content:"→"}
 .ico{width:20px;height:20px;flex:none;stroke:currentColor;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}

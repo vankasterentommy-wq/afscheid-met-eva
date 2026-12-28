@@ -10,10 +10,13 @@ interface Props {
   donker?: boolean;
   field?: string;
   class?: string;
+  /** Toon bij een belknop het telefoonnummer als tweede regel (hero). */
+  nummer?: boolean;
 }
-const { knop, settings, donker = false, field, class: extra } = Astro.props;
+const { knop, settings, donker = false, field, class: extra, nummer = false } = Astro.props;
 const primair = knop.stijl !== 'secundair';
-const cls = ['btn', donker ? (primair ? 'btn-l' : 'btn-o') : primair ? 'btn-p' : 'btn-s', extra].filter(Boolean).join(' ');
+const tel = nummer && knop.soort === 'bellen' ? settings?.contact?.telefoon?.trim() : undefined;
+const cls = ['btn', donker ? (primair ? 'btn-l' : 'btn-o') : primair ? 'btn-p' : 'btn-s', tel && 'btn-nr', extra].filter(Boolean).join(' ');
 const icon = knop.soort === 'bellen' ? 'phone' : knop.soort === 'whatsapp' ? 'chat' : null;
 ---
-<a href={knopHref(knop, settings)} class={cls} data-tina-field={field}>{icon && <Icon name={icon} />}{knop.tekst}</a>
+<a href={knopHref(knop, settings)} class={cls} data-tina-field={field}>{icon && <Icon name={icon} />}{tel ? <span class="btn-tk"><span>{knop.tekst}</span><span class="btn-tel">{tel}</span></span> : knop.tekst}</a>
