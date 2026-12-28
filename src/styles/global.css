@@ -449,6 +449,11 @@ nav.main{padding-left:var(--pad);padding-right:var(--pad)}
 .fmain .brand>span{display:block;min-height:0}
 .fmain .legal>span{display:block;min-height:0}
 .fmain .legal a{display:inline-flex;align-items:center;min-height:44px}
+/* Naamsvermelding JAVAKA: zelfde kleur als de regel, onderstreping alleen bij hover/focus */
+.fmain .legal .javaka-credit{white-space:nowrap}
+.fmain .legal .javaka-credit a{text-decoration:underline;text-decoration-color:transparent;text-decoration-thickness:1px;text-underline-offset:3px;transition:text-decoration-color .2s}
+.fmain .legal .javaka-credit a:hover,.fmain .legal .javaka-credit a:focus-visible{text-decoration-color:currentColor}
+.fmain .legal .javaka-credit a:focus-visible{outline-color:currentColor}
 .link{padding-top:15px;margin-top:-15px}
 /* Honeypot tegen spam (onzichtbaar) */
 .hp{position:absolute!important;left:-10000px;width:1px;height:1px;overflow:hidden}

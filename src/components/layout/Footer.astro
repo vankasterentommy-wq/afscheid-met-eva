@@ -56,6 +56,6 @@ const plaatsRegel = [s?.contact?.postcode, s?.contact?.plaats].filter(Boolean).j
   <div class="legal">
     <span>{f?.copyright}</span>
     <span>KvK {s?.bedrijf?.kvk} · btw {s?.bedrijf?.btw}{c?.functie && <> · {c.functie}</>}</span>
-    <span><a href={pathFor('privacy', lang)}>{f?.privacy}</a>{f?.voorwaarden && <> · <a href="/voorwaarden">{f.voorwaarden}</a></>}{cookies && <> · <a href={pathFor('privacy', lang)} data-consent-open>{s?.cookies?.instellingen}</a></>}</span>
+    <span><a href={pathFor('privacy', lang)}>{f?.privacy}</a>{f?.voorwaarden && <> · <a href="/voorwaarden">{f.voorwaarden}</a></>}{cookies && <> · <a href={pathFor('privacy', lang)} data-consent-open>{s?.cookies?.instellingen}</a></>} · <span class="javaka-credit">{lang === 'en' ? 'Website by' : 'Website door'} <a href="https://javakawebsites.nl/">JAVAKA</a></span></span>
   </div>
 </div>
