@@ -3,10 +3,13 @@ import { defineConfig } from 'astro/config';
 import netlify from '@astrojs/netlify';
 import sitemap from '@astrojs/sitemap';
 import tina from '@tinacms/astro/integration';
+import { existsSync, readdirSync } from 'node:fs';
 
 // Definitieve domeinnaam: pas aan via de env-variabele SITE_URL (Netlify) zodra het domein gekoppeld is.
 const site = process.env.SITE_URL || 'https://afscheidmeteva.nl';
 const onNetlify = process.env.NETLIFY === 'true';
+// Het blogoverzicht staat op noindex zolang er geen artikelen zijn; dan ook niet in de sitemap.
+const blogLeeg = !existsSync('src/content/blog') || !readdirSync('src/content/blog').some((f) => f.endsWith('.md'));
 
 export default defineConfig({
   site,
@@ -24,7 +27,7 @@ export default defineConfig({
   integrations: [
     tina(),
     sitemap({
-      filter: (page) => !/\/(bedankt|404|thank-you)$/.test(page.replace(/\/$/, '')),
+      filter: (page) => !/\/(bedankt|404|thank-you)$/.test(page.replace(/\/$/, '')) && !(blogLeeg && /\/blog$/.test(page.replace(/\/$/, ''))),
     }),
   ],
   vite: {

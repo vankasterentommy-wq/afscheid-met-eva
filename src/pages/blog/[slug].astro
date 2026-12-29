@@ -1,0 +1,114 @@
+---
+// Blogartikel (blogmodule van JAVAKA): kruimelpad, kop, kort antwoord, tekst, veelgestelde vragen,
+// één vervolgstap en "Lees ook". Schema: BlogPosting, BreadcrumbList en (bij vragen) FAQPage.
+import { render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import BlogLijst from '../../components/BlogLijst.astro';
+import BlogTeller from '../../components/BlogTeller.astro';
+import '../../styles/blog.css';
+import { artikelen, url, leestijd, datumTekst, isoDatum, gerelateerd, overzicht, type Artikel } from '../../lib/blog';
+import { blog } from '../../data/blog';
+
+export async function getStaticPaths() {
+  const alle = await artikelen();
+  return alle.map((artikel) => ({ params: { slug: artikel.id }, props: { artikel, alle } }));
+}
+
+interface Props {
+  artikel: Artikel;
+  alle: Artikel[];
+}
+const { artikel: a, alle } = Astro.props;
+const { Content } = await render(a);
+const d = a.data;
+const pagina = new URL(url(a), Astro.site).href;
+const bedrijf = { '@type': 'Organization', name: blog.bedrijf, url: new URL('/', Astro.site).href };
+const ook = gerelateerd(a, alle);
+
+const schema = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BlogPosting',
+    headline: d.titel,
+    description: d.omschrijving,
+    url: pagina,
+    mainEntityOfPage: pagina,
+    datePublished: isoDatum(d.datum),
+    dateModified: isoDatum(d.bijgewerkt ?? d.datum),
+    inLanguage: 'nl-NL',
+    ...(d.categorie ? { articleSection: d.categorie } : {}),
+    author: bedrijf,
+    publisher: bedrijf,
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: new URL('/', Astro.site).href },
+      { '@type': 'ListItem', position: 2, name: blog.naam, item: new URL(overzicht, Astro.site).href },
+      { '@type': 'ListItem', position: 3, name: d.titel, item: pagina },
+    ],
+  },
+  ...(d.faq.length
+    ? [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: d.faq.map((f) => ({ '@type': 'Question', name: f.vraag, acceptedAnswer: { '@type': 'Answer', text: f.antwoord } })) }]
+    : []),
+];
+---
+<Base path={url(a)} title={d.seoTitel ?? `${d.titel} | ${blog.bedrijf}`} description={d.omschrijving}>
+  <main>
+    <article class="blog-w" aria-labelledby="art-titel">
+      <header class="blog-kop">
+        <nav class="blog-kruim" aria-label="Kruimelpad">
+          <ol>
+            <li><a href={overzicht}>{blog.naam}</a></li>
+            {d.categorie && <li aria-current="page">{d.categorie}</li>}
+          </ol>
+        </nav>
+        <h1 id="art-titel">{d.titel}</h1>
+        <p class="blog-intro">{d.intro}</p>
+        <p class="blog-meta">
+          <time datetime={isoDatum(d.datum)}>{datumTekst(d.datum)}</time>
+          {d.bijgewerkt && <span>· Bijgewerkt <time datetime={isoDatum(d.bijgewerkt)}>{datumTekst(d.bijgewerkt)}</time></span>}
+          <span>· {leestijd(a)} min lezen</span>
+        </p>
+      </header>
+
+      <div class="blog-art">
+        <section class="blog-kort" aria-labelledby="kort-titel">
+          <h2 id="kort-titel">Kort antwoord</h2>
+          <ul>{d.kort.map((k) => <li>{k}</li>)}</ul>
+        </section>
+
+        <div class="blog-tekst">
+          <Content />
+        </div>
+
+        {d.faq.length > 0 && (
+          <section class="blog-faq" aria-labelledby="faq-titel">
+            <h2 id="faq-titel">Veelgestelde vragen</h2>
+            {d.faq.map((f) => (
+              <details>
+                <summary>{f.vraag}</summary>
+                <p>{f.antwoord}</p>
+              </details>
+            ))}
+          </section>
+        )}
+
+        <section class="blog-slot" aria-labelledby="slot-titel">
+          <h2 id="slot-titel">{blog.actie.titel}</h2>
+          <a class="btn btn-p blog-knop" href={blog.actie.href}>{blog.actie.knop}</a>
+        </section>
+      </div>
+
+      {ook.length > 0 && (
+        <section class="blog-ook" aria-labelledby="ook-titel">
+          <h2 id="ook-titel">Lees ook</h2>
+          <BlogLijst artikelen={ook} kop="h3" />
+        </section>
+      )}
+    </article>
+  </main>
+  <script type="application/ld+json" set:html={JSON.stringify(schema)} />
+  <BlogTeller />
+</Base>

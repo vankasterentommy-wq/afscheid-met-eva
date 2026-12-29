@@ -45,6 +45,10 @@
       "link": "/over-eva"
     },
     {
+      "tekst": "Blog",
+      "link": "/blog"
+    },
+    {
       "tekst": "Contact",
       "link": "/contact"
     }

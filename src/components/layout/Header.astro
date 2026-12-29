@@ -5,6 +5,7 @@ import Img from '../ui/Img.astro';
 import { isActive, safeUrl, telHref, waHref } from '../../lib/util';
 import { altPath, langOf, pathFor, t } from '../../lib/i18n';
 import type { Settings } from '../../lib/data';
+import { blogHeeftArtikelen, isBlogLink } from '../../lib/blogmenu';
 
 interface Props {
   settings?: Settings | null;
@@ -27,7 +28,7 @@ const taalHref = altPath(path);
     <button class="iconbtn burger" aria-label={tx.menuOpen} aria-expanded="false" aria-controls="menu"><Icon name="menu" /></button>
   </div>
   <nav class="main" id="menu" aria-label={tx.hoofdmenu}>
-    {s?.menu?.map((m, i) => m && (
+    {s?.menu?.map((m, i) => m && (blogHeeftArtikelen || !isBlogLink(m.link)) && (
       <a
         href={safeUrl(m.link) || pathFor('home', lang)}
         class:list={['nl', { on: isActive(m.link, path) }]}

@@ -1,0 +1,33 @@
+---
+// Blogoverzicht (blogmodule van JAVAKA). Zonder artikelen: korte melding en noindex.
+import Base from '../../layouts/Base.astro';
+import BlogLijst from '../../components/BlogLijst.astro';
+import BlogTeller from '../../components/BlogTeller.astro';
+import '../../styles/blog.css';
+import { artikelen, url, isoDatum, overzicht } from '../../lib/blog';
+import { blog } from '../../data/blog';
+
+const lijst = await artikelen();
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'Blog',
+  name: `${blog.naam} van ${blog.bedrijf}`,
+  url: new URL(overzicht, Astro.site).href,
+  inLanguage: 'nl-NL',
+  publisher: { '@type': 'Organization', name: blog.bedrijf, url: new URL('/', Astro.site).href },
+  blogPost: lijst.map((a) => ({ '@type': 'BlogPosting', headline: a.data.titel, url: new URL(url(a), Astro.site).href, datePublished: isoDatum(a.data.datum) })),
+};
+---
+<Base path={overzicht} title={blog.seoTitel} description={blog.omschrijving} noindex={lijst.length === 0}>
+  <main>
+    <div class="blog-w">
+      <header class="blog-kop">
+        <h1>{blog.titel}</h1>
+        <p class="blog-intro">{blog.intro}</p>
+      </header>
+      {lijst.length > 0 ? <BlogLijst artikelen={lijst} /> : <p class="blog-leeg">Binnenkort staan hier de eerste artikelen.</p>}
+    </div>
+  </main>
+  {lijst.length > 0 && <script type="application/ld+json" set:html={JSON.stringify(schema)} />}
+  <BlogTeller />
+</Base>

@@ -1,0 +1,25 @@
+---
+// Artikelen als rijen tussen dunne lijnen: datum, titel (link over de hele rij) en de korte omschrijving.
+import { url, datumTekst, isoDatum, leestijd, type Artikel } from '../lib/blog';
+
+interface Props {
+  artikelen: Artikel[];
+  kop?: 'h2' | 'h3';
+}
+const { artikelen, kop = 'h2' } = Astro.props;
+const Kop = kop;
+---
+<ol class="blog-lijst">
+  {artikelen.map((a) => (
+    <li>
+      <p class="blog-datum">
+        <time datetime={isoDatum(a.data.datum)}>{datumTekst(a.data.datum)}</time>
+        <br />{leestijd(a)} min lezen
+      </p>
+      <div>
+        <Kop><a href={url(a)}>{a.data.titel}</a></Kop>
+        <p>{a.data.omschrijving}</p>
+      </div>
+    </li>
+  ))}
+</ol>

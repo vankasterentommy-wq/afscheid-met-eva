@@ -41,8 +41,9 @@ export const slugOfPath = (path: string): string => {
   return p.replace(/^\//, '') || 'home';
 };
 
-/** Dezelfde pagina in de andere taal. */
-export const altPath = (path: string): string => pathFor(slugOfPath(path), langOf(path) === 'en' ? 'nl' : 'en');
+/** Dezelfde pagina in de andere taal. De blog is alleen Nederlands: daar wordt het de Engelse homepage. */
+export const altPath = (path: string): string =>
+  /^\/blog(\/|$)/.test(path) ? pathFor('home', 'en') : pathFor(slugOfPath(path), langOf(path) === 'en' ? 'nl' : 'en');
 
 /** Vaste teksten in de code (de rest komt uit Tina). */
 const T = {

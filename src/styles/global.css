@@ -554,3 +554,8 @@ nav.main>.taal-d{display:none}
 .home.mbar-aan .mbar{transform:none;visibility:visible}
 }
 @media (max-width:860px) and (prefers-reduced-motion:reduce){.home .mbar{transition:none}}
+
+/* blog (blogmodule van JAVAKA, op maat): kleuren van de site; koppen en knoppen komen uit de regels hierboven */
+.blog-w{--blog-tekst:var(--ink);--blog-zacht:var(--muted);--blog-lijn:var(--line);--blog-vlak:var(--sand);--blog-accent:var(--bordeaux)}
+.blog-w a:not(.btn){color:var(--bordeaux)}
+.blog-lijst h2 a,.blog-lijst h3 a{text-decoration:none}

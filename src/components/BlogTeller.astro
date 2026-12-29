@@ -1,0 +1,41 @@
+---
+// Teller van het blogportaal van JAVAKA: hoe vaak blogs gelezen worden en waar lezers daarna heen klikken.
+// Zonder cookies en zonder opslag in de browser; er gaat alleen een sitecode, het adres van de pagina en (bij een klik)
+// het interne doeladres naar het portaal. Bots en geautomatiseerde browsers tellen niet mee.
+import { blog } from '../data/blog';
+
+const site = (blog as { site?: string }).site ?? '';
+const eind = 'https://portaal.javakawebsites.nl/api/teller';
+const aan = /^[a-z0-9]+(-[a-z0-9]+)*$/.test(site);
+---
+{aan && (
+  <script is:inline define:vars={{ site, eind }}>
+    (function () {
+      if (navigator.webdriver || /bot|crawl|spider|slurp|preview|lighthouse|headless/i.test(navigator.userAgent)) return;
+      function stuur(d) {
+        d.s = site;
+        var tekst = JSON.stringify(d);
+        try {
+          if (navigator.sendBeacon && navigator.sendBeacon(eind, new Blob([tekst], { type: 'text/plain' }))) return;
+        } catch (e) {}
+        try { fetch(eind, { method: 'POST', body: tekst, keepalive: true, mode: 'no-cors' }); } catch (e) {}
+      }
+      var pad = location.pathname;
+      function lezen() { stuur({ t: 'lezen', p: pad }); }
+      if (document.visibilityState === 'visible') lezen();
+      else document.addEventListener('visibilitychange', function zichtbaar() {
+        if (document.visibilityState !== 'visible') return;
+        document.removeEventListener('visibilitychange', zichtbaar);
+        lezen();
+      });
+      document.addEventListener('click', function (e) {
+        var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+        if (!a) return;
+        var u;
+        try { u = new URL(a.href, location.href); } catch (x) { return; }
+        if (u.origin !== location.origin || u.pathname === pad) return;
+        stuur({ t: 'klik', p: pad, n: u.pathname });
+      });
+    })();
+  </script>
+)}

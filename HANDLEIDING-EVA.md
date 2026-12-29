@@ -30,6 +30,7 @@ Hoi Eva! Met deze handleiding pas je zelf teksten en foto's op je website aan. J
 - Een **nieuwe alinea**: laat een lege regel staan (twee keer Enter).
 - Teksten tussen **[haakjes]** zijn nog niet ingevuld. Vervang ze door je eigen tekst.
 - Je telefoonnummer, WhatsApp, e-mail, KvK en het menu staan op één plek: **Instellingen** (menu linksboven ☰). Pas je daar iets aan, dan verandert het overal op de site.
+- In het menu staat ook **Blog**. Dat item is pas op de site te zien zodra je eerste blog via het portaal van JAVAKA geplaatst is. Je kunt het verplaatsen of een andere naam geven, maar laat de link `/blog` staan.
 
 ---
 

@@ -1,0 +1,82 @@
+/* Blog (blogmodule van JAVAKA). Erft lettertypes, koppen en kleuren van de site.
+   Aanpassen kan met deze variabelen in global.css, bijv. :root{--blog-accent:var(--oranje)}. */
+.blog-w {
+  --_tekst: var(--blog-tekst, currentColor);
+  --_zacht: var(--blog-zacht, color-mix(in srgb, currentColor 70%, transparent));
+  --_lijn: var(--blog-lijn, color-mix(in srgb, currentColor 16%, transparent));
+  --_vlak: var(--blog-vlak, color-mix(in srgb, currentColor 5%, transparent));
+  --_accent: var(--blog-accent, currentColor);
+  width: min(var(--blog-breed, 1200px), 100% - 48px);
+  margin-inline: auto;
+}
+.blog-kop { padding-block: clamp(48px, 8vw, 112px) clamp(28px, 4vw, 48px); }
+.blog-kop h1 { max-width: 20ch; text-wrap: balance; }
+.blog-kop .blog-intro { max-width: 44rem; margin-top: 20px; font-size: clamp(18px, 1.1rem + .3vw, 21px); color: var(--_zacht); }
+
+.blog-kruim ol { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 20px; padding: 0; list-style: none; font-size: 15px; font-weight: 600; }
+.blog-kruim li + li::before { content: '/'; margin-right: 8px; color: var(--_zacht); }
+.blog-kruim a { display: inline-flex; align-items: center; min-height: 44px; margin-block: -12px; text-decoration: underline; text-underline-offset: 3px; }
+.blog-kruim [aria-current] { color: var(--_zacht); }
+.blog-meta { display: flex; flex-wrap: wrap; gap: 6px 8px; margin-top: 20px; font-size: 15px; color: var(--_zacht); }
+
+/* Overzicht: rijen tussen dunne lijnen. */
+.blog-lijst { margin: 0 0 clamp(56px, 8vw, 104px); padding: 0; list-style: none; border-top: 1px solid var(--_lijn); }
+.blog-lijst > li { display: grid; grid-template-columns: minmax(0, 11rem) minmax(0, 1fr); gap: 8px 40px; padding-block: 28px; border-bottom: 1px solid var(--_lijn); position: relative; }
+.blog-lijst h2 { font-size: clamp(24px, 1.2rem + 1vw, 32px); line-height: 1.15; text-wrap: balance; }
+.blog-lijst h2 a::after { content: ''; position: absolute; inset: 0; }
+.blog-lijst h2 a:hover, .blog-lijst h2 a:focus-visible { text-decoration: underline; text-underline-offset: 4px; }
+.blog-lijst p { margin-top: 8px; color: var(--_zacht); max-width: 46rem; }
+.blog-lijst .blog-datum { font-size: 15px; color: var(--_zacht); margin: 4px 0 0; }
+.blog-leeg { padding-block: 28px clamp(56px, 8vw, 104px); border-top: 1px solid var(--_lijn); color: var(--_zacht); }
+
+/* Artikel. */
+.blog-art { max-width: 46rem; }
+.blog-kort { margin-bottom: 40px; padding: 24px 28px; background: var(--_vlak); border-left: 3px solid var(--_accent); }
+.blog-kort h2 { font-size: 15px; font-family: inherit; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; margin-bottom: 12px; }
+.blog-kort ul { display: grid; gap: 10px; margin: 0; padding-left: 1.1em; list-style: disc; }
+.blog-tekst { font-size: clamp(17px, 1rem + .2vw, 19px); line-height: 1.7; }
+.blog-tekst > * + * { margin-top: 1.2em; }
+.blog-tekst h2 { margin-top: 2.2em; font-size: clamp(26px, 1.3rem + 1vw, 36px); line-height: 1.12; text-wrap: balance; }
+.blog-tekst h3 { margin-top: 1.8em; font-size: clamp(21px, 1.1rem + .4vw, 25px); line-height: 1.2; }
+.blog-tekst h2 + *, .blog-tekst h3 + * { margin-top: .7em; }
+.blog-tekst a { text-decoration: underline; text-underline-offset: 3px; color: var(--_accent); }
+.blog-tekst ul { list-style: disc; padding-left: 1.25em; }
+.blog-tekst ol { list-style: decimal; padding-left: 1.4em; }
+.blog-tekst li + li { margin-top: .45em; }
+.blog-tekst strong { font-weight: 600; }
+.blog-tekst blockquote { padding: 20px 24px; background: var(--_vlak); }
+.blog-tekst img { margin-block: 1.6em; }
+.blog-tekst table { display: block; overflow-x: auto; border-collapse: collapse; font-size: 16px; }
+.blog-tekst th, .blog-tekst td { padding: 10px 14px; border-bottom: 1px solid var(--_lijn); text-align: left; vertical-align: top; min-width: 8rem; }
+.blog-tekst hr { border: 0; border-top: 1px solid var(--_lijn); margin-block: 2.4em; }
+
+.blog-faq { margin-top: 64px; }
+.blog-faq h2 { font-size: clamp(26px, 1.3rem + 1vw, 36px); margin-bottom: 16px; }
+.blog-faq details { border-top: 1px solid var(--_lijn); }
+.blog-faq details:last-child { border-bottom: 1px solid var(--_lijn); }
+.blog-faq summary { display: flex; justify-content: space-between; gap: 16px; align-items: center; min-height: 56px; padding-block: 12px; font-weight: 600; cursor: pointer; list-style: none; }
+.blog-faq summary::-webkit-details-marker { display: none; }
+.blog-faq summary::after { content: '+'; font-size: 24px; line-height: 1; }
+.blog-faq details[open] summary::after { content: '−'; }
+.blog-faq details p { padding-bottom: 20px; color: var(--_zacht); }
+
+.blog-slot { margin-block: 72px clamp(56px, 8vw, 104px); padding-top: 40px; border-top: 1px solid var(--_lijn); }
+.blog-slot h2 { font-size: clamp(26px, 1.3rem + 1vw, 36px); max-width: 22ch; text-wrap: balance; }
+.blog-slot .blog-knop { margin-top: 24px; }
+/* Valt terug op de knopstijl van de site (.knop) als die er is. */
+:where(.blog-knop) { display: inline-flex; align-items: center; min-height: 52px; padding: 0 28px; border-radius: 99px; border: 1.5px solid currentColor; font-weight: 600; }
+
+.blog-ook { margin-top: 72px; }
+.blog-ook h2 { font-size: clamp(24px, 1.2rem + .8vw, 30px); margin-bottom: 8px; }
+
+/* Blok "Laatste artikelen" op de homepage. */
+.blog-laatste { padding-block: clamp(56px, 8vw, 104px); }
+.blog-laatste .blog-laatste-kop { display: flex; justify-content: space-between; align-items: end; gap: 16px; flex-wrap: wrap; margin-bottom: 24px; }
+.blog-laatste .blog-alle { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+.blog-laatste .blog-lijst { margin-bottom: 0; }
+
+@media (max-width: 720px) {
+  .blog-lijst > li { grid-template-columns: minmax(0, 1fr); gap: 4px; padding-block: 22px; }
+  .blog-lijst .blog-datum { order: 2; }
+  .blog-kort { padding: 20px; }
+}

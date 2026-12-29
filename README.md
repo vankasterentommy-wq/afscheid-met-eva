@@ -80,6 +80,15 @@ node scripts/css-equiv.mjs             # computed styles bron-CSS ↔ omgezette 
 node scripts/checks.mjs                # overflow, tikvlakken, hero-knop, letterlijke tekstcontrole
 ```
 
+## Blog (portaal van JAVAKA)
+
+De blog is op maat ingebouwd, op basis van de blogmodule van JAVAKA (`javaka-admin/sjablonen/blogmodule`). Alleen Nederlands.
+- Artikelen: `src/content/blog/<slug>.md` (collectie in `src/content.config.ts`). Het portaal van JAVAKA zet ze daar via GitHub neer; Tina gebruikt deze map niet.
+- Instellingen: `src/data/blog.ts` (sitecode `afscheid-met-eva` voor de teller, pad `/blog/`). De site schrijft de adressen zonder slash: `/blog` en `/blog/<slug>` (`src/lib/blog.ts`).
+- Pagina's: `src/pages/blog/index.astro` en `[slug].astro`, met Eva's `Base` (`path`-prop). Opmaak: `src/styles/blog.css` plus de kleuren onderaan `global.css`.
+- Menu: het item "Blog" (link `/blog`) staat in Tina (`content/settings/site.json`). Header en footer verbergen het zolang er geen zichtbaar artikel is (`src/lib/blogmenu.ts`); `/blog` staat dan op noindex en niet in de sitemap.
+- Geen Engelse versie: blogpagina's krijgen geen hreflang, en de taalknop gaat naar `/en` (`altPath` in `src/lib/i18n.ts`).
+
 ## Aandachtspunten
 
 - **Privacyverklaring (verplicht te vermelden):** inzendingen van het contactformulier worden verwerkt en opgeslagen via **Netlify Forms** (Netlify, Inc., VS), en meldingen gaan per e-mail naar Eva. De privacyverklaring (`content/pages/privacy.json`) noemt dit, inclusief het **IP-adres** en de Google-cookies (door Eva goedgekeurd).

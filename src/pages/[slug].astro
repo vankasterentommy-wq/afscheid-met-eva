@@ -5,7 +5,7 @@ import { readdirSync } from 'node:fs';
 import Page from '../components/Page.astro';
 
 export const getStaticPaths = (() => {
-  const vast = ['home', '404', 'overlijden-melden', 'uitvaart-regelen', 'kosten', 'voor-overlijden', 'over-eva', 'contact', 'privacy', 'voorwaarden'];
+  const vast = ['home', '404', 'overlijden-melden', 'uitvaart-regelen', 'kosten', 'voor-overlijden', 'over-eva', 'contact', 'privacy', 'voorwaarden', 'blog'];
   return readdirSync('content/pages')
     .filter((f) => f.endsWith('.json'))
     .map((f) => f.replace(/\.json$/, ''))

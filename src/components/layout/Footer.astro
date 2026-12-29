@@ -5,6 +5,7 @@ import Img from '../ui/Img.astro';
 import { mailHref, safeUrl, telHref, waHref } from '../../lib/util';
 import type { Settings } from '../../lib/data';
 import { pathFor, type Lang } from '../../lib/i18n';
+import { blogHeeftArtikelen, isBlogLink } from '../../lib/blogmenu';
 
 interface Props {
   settings?: Settings | null;
@@ -47,7 +48,7 @@ const plaatsRegel = [s?.contact?.postcode, s?.contact?.plaats].filter(Boolean).j
   </div>
   <div>
     <strong>{f?.kopMenu}</strong>
-    {s?.menu?.map((m) => m && <a href={safeUrl(m.link) || '/'}>{m.tekst}</a>)}
+    {s?.menu?.map((m) => m && (blogHeeftArtikelen || !isBlogLink(m.link)) && <a href={safeUrl(m.link) || '/'}>{m.tekst}</a>)}
   </div>
   <div>
     <strong>{f?.kopWerkgebied}</strong>
