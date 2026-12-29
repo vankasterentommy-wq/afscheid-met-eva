@@ -28,3 +28,28 @@
   for = "/admin/*"
   [headers.values]
     X-Robots-Tag = "noindex"
+
+# Portaal van JAVAKA: je blogs en andere diensten.
+[[redirects]]
+  from = "/portaal"
+  to = "https://portaal.javakawebsites.nl/?site=afscheid-met-eva"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "/portaal/*"
+  to = "https://portaal.javakawebsites.nl/?site=afscheid-met-eva"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "/portal"
+  to = "https://portaal.javakawebsites.nl/?site=afscheid-met-eva"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "/portal/*"
+  to = "https://portaal.javakawebsites.nl/?site=afscheid-met-eva"
+  status = 302
+  force = true
